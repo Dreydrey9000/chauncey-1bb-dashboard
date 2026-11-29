@@ -1,34 +1,34 @@
-// Daily inspiration brief — study → imitate → tweak (AM edition, 7:00a ET)
-// Generated 2026-11-29 morning by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, pulled ~7:00a ET); founder stats = OFFICIAL_API (posts_all.csv through the 6:31a Zernio refresh).
+// Daily inspiration brief — study → imitate → tweak (PM edition, 6:00p ET)
+// Generated 2026-11-29 evening by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, pulled ~6:10p ET); founder stats = OFFICIAL_API (posts_all.csv 6:31a snapshot + Zernio fresh pull 6:02p ET).
 window.INSPIRE = {
-  date: '2026-11-29 (AM)',
+  date: '2026-11-29 (PM)',
   drey: {
     reel: {
-      url: 'https://www.instagram.com/reel/DgQD3Yxxlz9/',
-      who: 'rowancheung',
-      views: 25942,
-      comments: 31,
-      why: 'Rowan’s 11-27 build reel, recycled — his lane posted nothing new since Friday (quiet holiday scan): 25,942 views / 31 comments at the 7a pull (+2,712 views, +4 comments since yesterday 6p; his last-9 median is 43,411). Mechanic: one real problem from his own day, the tool he built for it, one comment keyword at the close — still climbing two days later. His reel has 31 comments; your zero-comment streak is now 29 feed posts (last comment 11-03 11:31p ET).'
+      url: 'https://www.instagram.com/reel/DdtozFhD5Qv/',
+      who: 'liamottley',
+      views: 31874,
+      comments: 29,
+      why: 'Liam’s top reel of his last 12 — 31,874 views / 29 comments (2.22x his 12-reel median of 14,386.5, comment rate 0.09%). Your lane’s only studied profile with no post since 11-19, so tonight you get his best instead of nothing new: 63 seconds of “I tried Alex Becker’s dopamine detox: work, read, stare at a wall. Working great so far!” — borrowed authority, self-experiment, deadpan punchline, zero questions asked, zero comments needed. His 92-comment median comes from list hooks; this one didn’t need them to be his #1.'
     },
-    tweak: 'THE TWEAK — day 6, and today is the deadline you set: noon. ONE on-camera confession/room reel, no slogan (all 10 of your last 10 feed posts carry it — verified this morning), close with one comment word — BOTTLENECK — and reply personally to everyone who says it. The slot is not the variable (noon median 146, n=25 vs 187 elsewhere — the format is). Prediction stands (medium): ≥2 comments @48h = Tuesday noon. If it doesn’t ship today, VOID, not wrong. Proof from your own feed: Saturday’s 7:03p pricing reel — the only on-camera anecdote this week — finished 259, ~1.8x your reels median (146, n=33 since 11-01). On-camera works; templates don’t.',
+    tweak: 'THE TWEAK — make Liam’s borrowed-authority experiment a Drey build story: “I tried giving 7 jobs to AI agents instead of hiring 7 people — here’s what actually happened.” On camera, real numbers or real artifacts on screen, your plain-analogy register, no borrowed script. Keep the deadpan close; cut the slogan and close with ONE comment word — BOTTLENECK — and reply to everyone who says it. Why force comments now: your zero-comment streak hit 30 feed posts (last comment 11-03), and today’s noon reel closed “What’s the one task you still think about after work?” and got 0 comments — open questions aren’t working for you; a single-word ask might.',
     postIdeas: [
-      'Your 11-25 compute-math reel finished at 995 — 6.2x your ai_systems median (161, n=34 since 10-30). After today’s confession reel, next week: one real-numbers reel per week (your own $200/mo plan vs the ~$20,000 of compute behind it) between confession reels.',
-      'If filming slips again: statics median 362 (n=3) vs reels 146 (n=33) since 11-01 — a static with one real number beats another template reel in the auto slot. The auto slots keep the account warm — yesterday’s pair landed 144 / 259.'
+      'The noon slot went out today (12:04p, 107 views at ~6h) but as another AI-systems template — not the confession reel. You still owe the account one confession/room reel: all-time median 1,117 views (n=7) vs 161 (n=34) for ai_systems since 10-30 — a 6.9x gap. Film it tomorrow noon.',
+      'Proof that on-camera works: Saturday’s 7:03p pricing reel (on-camera anecdote) finished at 291 — ~2.0x your reels median of 146 (n=34 since 11-01). Templates land 107-152; camera lands 291. The camera is the variable, not the slot.'
     ]
   },
   kevin: {
     reel: {
-      url: 'https://www.instagram.com/reel/DgQMZLuB5Nh/',
-      who: 'gerardadams',
-      views: 152673,
-      comments: 86,
-      why: 'Gerard’s 11-27 reel, recycled — same quiet scan, but it kept compounding: 101,021 → 152,673 overnight (+51,652, +51%), comments 41 → 86. It broke out from a 2,953 floor ~24h in and is now ABOVE his 98k–137k band — 9 of his last 12 sit inside it. The lesson for you: his top-performing ask is the same shape as YOUR top reel — a direct “what rooms are you in / not in” question to camera — and floors can go vertical a day late. Don’t grade anything too early.'
+      url: 'https://www.instagram.com/reel/DgVHRJtsE91/',
+      who: 'bedroskeuilian',
+      views: 206902,
+      comments: 39,
+      why: 'Bedros posted NEW today (10:10a ET): 206,902 views / 39 comments in ~8 hours — already 1.05x his 12-reel median of 197,636 and still climbing. Mechanic: a 63-second customer story told like a movie — a customer’s car gets broken into, his favorite rash guard is stolen, he DMs the brand not asking for anything, and the founder replaces it anyway. “When you put the customer first, everything else works itself out.” No advice-giving, one acted-out story, service as the hero.'
     },
-    tweak: 'THE TWEAK — the room-sequel, day 6 of the same prescription: ship it TODAY 3–7p ET. Your #1 reel is the room reel (7,389 = 5.1x your room median of 1,461, n=12 since 10-30) and the sequel question is already in its caption: “What rooms are you not in that you should be in?” Film one take: the room you were in before vs the room that changed the business — volleyball counts, your #2 reel is the volleyball reel (7,016, still climbing +503 in a day, six days after posting). Prediction (medium): ≥2,000 @48h and ≥5 comments. If it doesn’t ship, VOID, not wrong.',
+    tweak: 'THE TWEAK — ship the room-sequel tomorrow as a SERVICE story, not a lecture: one specific moment when a room or a relationship bailed you out — the call you made at the worst moment, the person who picked up. Same format as his: 60 seconds, one moment, no lesson stated until the last line, close with the question already written in your #1 reel’s caption: “What rooms are you not in that you should be in?” You didn’t post today; his reel is your blueprint tomorrow 3-7p ET.',
     postIdeas: [
-      'Your reels 15–19h ET median 1,503.5 (n=10) vs 892 elsewhere since 10-01 — that is the window for the room-sequel today.',
-      'Log the honest miss: Saturday’s 6p static shipped inside the recommended 4–9p window and still finished 594 vs your 1,755.5 statics median (n=18 since 11-01) — holiday-weekend compression or the “5 words” listicle; one Saturday is not a verdict. Your top two statics since 11-01 are personal: 5,925 (brother, 11-15) and 3,599 (11-18) — personal beats polished.'
+      'Nothing posted today (last post Sat 6:01p, 690 views — 0.39x your 1,755.5 statics median, n=18 since 11-01). Reboot with a personal static, not another listicle: your two best statics since 11-01 are personal — 5,925 (11-15) and 3,599 (11-18) vs 1,755.5 median. 3.4x on personal.',
+      'Timing holds for statics too: your 5-8p ET statics median is 3,599 (n=5) vs 1,704 (n=13) elsewhere since 11-01 — double. The 3-7p window the morning brief gave the sequel applies to statics as well.'
     ]
   },
-  note: 'MORNING — test day. The lookalike scan is quiet: nothing new from any of the four since Friday (Bedros newest 11-26, Gerard and Rowan 11-27, Liam 11-19); the only mover is Gerard’s breakout compounding 101,021 → 152,673 (+51,652, comments 41 → 86, ~52x off its 2,953 floor two mornings ago) and Bedros’s Thanksgiving reel settled at 175,617 (+127; his 12-reel median is 201,560.5). FOUNDER SNAPSHOT (6:31a): Drey’s auto pair landed 144 (noon) / 259 (7:03p) vs the 146 reels median (n=33 since 11-01); zero-comment streak 29. Kevin’s Saturday 6p static finished 594 vs 1,755.5 statics median; his room reel (7,389) and volleyball reel (7,016) are both still climbing. GRADES DUE TODAY: Drey’s 11-27 noon reel reads 140 at the 6:31a snapshot vs the 441 call — final read at today’s noon deadline (trending MISS); the 11-26 7:01p reel closed 203 vs 700 = MISS. Both never-shipped tests get their slots TODAY — Drey’s confession reel with the comment-word close at noon, Kevin’s room-sequel 3–7p ET; both grade at 48h or go VOID. Provenance: lookalike stats = PUBLIC_PROXY (TokScript, ~7:00a ET pull); founder stats = OFFICIAL_API (posts_all.csv through the 6:31a refresh).'
+  note: 'EVENING — new signal: Bedros broke the weekend silence and posted today at 10:10a ET — 206,902 views / 39 comments in ~8h (1.05x his 197,636 median, still climbing). Meltzer posted twice today (3,029 / 508 views — his recent median is 3,117; frequency doesn’t lift him). Liam and Gerard: nothing new. TODAY’S DELTA: Drey shipped the noon slot (12:04p) but as an AI-systems template reel — 107 views at ~6h vs 146 reels median (trending miss), 0 comments, slogan still on, no comment word — so the confession-reel test stands UNRUN, day 6. Kevin posted nothing; the room-sequel stands UNRUN, day 6. GRADES: Drey 11-27 noon reel closed at 140 vs the 441 call = MISS; Saturday’s on-camera pricing reel finished 291 = ~2.0x median (the camera, not the slot). Kevin’s Saturday static closed 690 vs 1,755.5 median = miss (0.39x). ADJUSTMENT FOR TOMORROW: both tests are 6 days unshipped and the pattern is clear — the auto slots keep firing templates while the prescribed formats (confession reel, service-story sequel) don’t get filmed. Tomorrow: film ONE on-camera reel in the morning, before the noon auto-slot runs, in each founder’s voice — Drey’s agents-experiment confession, Kevin’s room-service story — then let the autos run around them. Provenance: lookalike stats = PUBLIC_PROXY (TokScript, ~6:10p ET pull); founder stats = OFFICIAL_API (posts_all.csv 6:31a snapshot + Zernio fresh pull 6:02p ET).'
 }

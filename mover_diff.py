@@ -14,9 +14,12 @@ Prints, from THIS run's files only (no carried-forward numbers):
 Usage: /opt/homebrew/bin/python3 mover_diff.py
 """
 import json
+import os
 import re
+import sys
 
 DASH = "/Users/andrethomas/.hermes/workspaces/chauncey/dashboard"
+SNAPSHOT = os.path.join(DASH, ".prev_day", "data.js")
 
 
 def load_data_js(path):
@@ -35,7 +38,12 @@ def followers_now(d, key):
 
 
 def main():
-    old = load_data_js(f"{DASH}/.prev_day/data.js")
+    if not os.path.exists(SNAPSHOT):
+        print("no .prev_day/data.js snapshot — run step 2 of CRON_REFRESH.md "
+              "(snapshot yesterday's files BEFORE the pull) then retry; "
+              "biggest-mover comparison unavailable this run")
+        sys.exit(1)
+    old = load_data_js(SNAPSHOT)
     new = load_data_js(f"{DASH}/site/data.js")
 
     print("OLD generated:", old.get("generated"))

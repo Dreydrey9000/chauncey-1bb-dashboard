@@ -19,6 +19,8 @@ OFFICIAL_API). Predictions are graded, never silently dropped.
 | 2026-11-26 AM | Kevin | Room-sequel reel (the room you almost didn't join / left) posted 3–7p ET lands above the 30d reel median ×2 (reels 3–7p window median 1,379 n=13; his two best reels ever are the last two on-camera room/life reels at 6,686 and 6,619) | >2,000 @48h | medium | — |
 | 2026-11-27 AM | Drey | Noon auto-slot ships as a mechanism reel (impossible image → plain-mechanism → operator pain, one real number in line 1) with NO slogan and a question close — beats the template ceiling that every slogan reel hits | >441 @48h | medium | — |
 | 2026-11-27 AM | Kevin | Room-sequel reel filmed and posted 3–7p ET TODAY with the comment-ROOM close (Gerard's 11-24 mechanic) clears 2,000 @48h and draws ≥5 comments | >2,000 @48h AND ≥5 comments | medium | — |
+| 2026-12-01 AM | Drey | FlexiQuad-spine reel in the noon slot (cold-open payoff, one analogy, two real numbers, honest-limits close, no slogan) beats the noon-auto median 140 (n=17 since 11-01) and clears the template ceiling | >441 @48h | medium | — |
+| 2026-12-01 AM | Kevin | Brotherhood confession (Gerard 11-24 mechanic, own room story) posted 5–8p ET today clears the 5–8p statics median 2,730 (n=9) — if filmed as a reel instead, clears 2,000 (reels 30d median 1,173.5, n=12) | ≥2,730 @48h (static) / >2,000 (reel) | medium | — |
 
 ## Graded
 

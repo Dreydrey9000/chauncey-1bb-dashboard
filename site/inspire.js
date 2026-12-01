@@ -1,34 +1,34 @@
-// Daily inspiration brief — study → imitate → tweak (AM edition, 7:00a ET)
-// Generated 2026-12-01 morning by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, pulled ~7:02a ET, all five profiles returned 12/12); founder stats = OFFICIAL_API (Zernio posts_all.csv 6:31a snapshot).
+// Daily inspiration brief — study → imitate → tweak (PM edition, 6:00p ET)
+// Generated 2026-12-01 evening by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, pulled ~5:57p ET, all three scanned profiles returned 12/12, transcripts pulled for 3 reels); founder stats = OFFICIAL_API (Zernio REST pull 6:01p ET + posts_all.csv 6:31a snapshot; today's midday posts not yet in CSV).
 window.INSPIRE = {
-  date: '2026-12-01 (AM)',
+  date: '2026-12-01 (PM)',
   drey: {
     reel: {
-      url: 'https://www.instagram.com/reel/DgIjH0ex9ui/',
+      url: 'https://www.instagram.com/reel/Dgazzych5Bd/',
       who: 'rowancheung',
-      views: 77883,
-      comments: 21,
-      why: 'Rowan’s FlexiQuad drone reel (11-24) — 77,883 plays / 1,350 likes / 21 comments, his #2 since June (his Nov median is 36,930, n=9). Transcript pulled, and the spine is the whole lesson: cold open with the payoff (“This drone keeps flying after crashing into things”), one plain-mechanism explanation, two real numbers, then the honest-limits paragraph (“to be clear, it’s not perfected yet”) BEFORE the payoff-for-you close. Research link in caption. No face, no hype — the fact carries it.'
+      views: 7375,
+      comments: 1,
+      why: 'Rowan posted THIS at 3:12p ET — 7,375 views, 116 likes, 1 comment in ~2.8h (too fresh to rank against his Nov median of 42,703.5, n=8 — the mechanic is the lesson, not the number). Transcript pulled: a pure fact reel on the Deep Venture autonomous underwater robot — cold open on the payoff (a robot that works seven miles down with nobody driving it), two real numbers (550 pounds, 6,000 meters near Bermuda), plain mechanism (no tether, 3D seafloor maps), honest limits, application close. No face, no hook question, no hashtags. The fact carries it.'
     },
-    tweak: 'THE TWEAK — same spine, your proof: “This AI system kept working after my business broke.” One real agent that survived a real failure — price quote changed, the API errored, the client was late — one plain-mechanism line, two real numbers, the honest limits before your close. No slogan, no “Follow for” line. Post it in the NOON slot today instead of the auto. Grounds: your noon autos since 11-01 have a median of 140 (n=17) while your 11-12 coach reel — same slot, a story with Kevin in it — did 1,667 (8 shares, 1 comment, still your last commented post 25 posts ago). The room-pair you filmed on 10-27 still owns your top two: 2,747 and 2,731. Filmed proof beats template talk every time.',
+    tweak: 'THE TWEAK — same spine, your proof: “This agent finished the job while I was at dinner.” One of your seven pocket agents, one real job it completed untethered, two real numbers, one honest limit (“to be clear, it still can’t…”), then stop. Statement close — no “What X?” question, no “Follow for” line. Grounds: your last 25 feed posts have 0 comments and the 17 noon autos since 11-01 carry 1 comment total (median 140); the question-plus-follow close has stopped earning anything. Your 10-27 room-pair (2,747 and 2,731 views) is still your all-time top two — filmed proof beats template talk.',
     postIdeas: [
-      'Cold-open-by-payoff static: your confession/room median is 897 vs 183 for ai_systems (n=7 vs 50) — the opener that names the payoff in line one is your proven lane; use it for the mechanism static too, not just room posts.',
-      'Kill the question close: 17 noon autos since 11-01, median 140, zero comments. Your last comment was 11-12 — on the reel that told a story instead of asking a question. Stop asking, start telling.'
+      'Statement-close test on the noon auto: 17 noon autos since 11-01, median 140 views, 1 comment total — end tomorrow’s noon caption with a flat statement and nothing after it.',
+      'Room-pair sequel: your top two posts ever are the 10-27 filmed-conversation reels (2,747 and 2,731) — 4.9x your ai_systems median of 183 (n=50). Film the next one with the payoff cold-opened in the first frame.'
     ]
   },
   kevin: {
     reel: {
-      url: 'https://www.instagram.com/reel/DgISjnjB8zk/',
-      who: 'gerardadams',
-      views: 135623,
-      comments: 92,
-      why: 'Gerard’s 11-24 “brotherhood” reel — 135,623 plays / 92 comments, right on his 128,547.5 last-12 median. Transcript pulled: it’s a 28-second voiceover confession — “my spirit is craving rooms where I can grow closer to God alongside other men who want the same thing” — the loneliness of leading, what he’s actually starving for, then ONE soft offer line at the very end (comment BROTHERHOOD). The confession is the content; the offer is a footnote.'
+      url: 'https://www.instagram.com/reel/DgXujvJBDS5/',
+      who: 'davidmeltzer',
+      views: 13917,
+      comments: 17,
+      why: 'Meltzer’s 11-30 10:29a ET reel — 13,917 views, 371 likes, 17 comments: 3.72x his recent median (3,737.5, n=10) and his biggest hit of the week. Transcript pulled: one blunt values standard, held three ways — “Don’t do business with them. No matter the money, no matter the employee, no matter the partner.” ~40 seconds, talking head, the title IS the lesson. No story, no offer — the standard is the content.'
     },
-    tweak: 'THE TWEAK — borrow the CONFESSION, not the offer: 30 seconds on camera, calm, first person — the room you almost didn’t join, what the men at that table actually ask you at home and what God’s been teaching you lately — and only the last line points anywhere (the apply link stays in bio, no comment-gating, no “DM CLUB”). Your room statics are your strongest lane: room-theme 30d median 1,866 (n=10) and your best comments post ever is the 11-04 room reel at 4,807 views / 53 comments. Post 5–8p ET — that window’s statics median is 2,730 (n=9) vs 1,920 elsewhere (1.42x). You’re 61h dark; the confession is the restart.',
+    tweak: 'THE TWEAK — borrow the standard, keep your calm: the one kind of person you won’t let in the room no matter what they’d pay. High character as the filter is the actual 1BB promise — say it in your register, not Meltzer’s bluntness. Faith/family frame, ~30 seconds, offer nowhere. A static version is your strongest form: statics median 1,815 vs reels 1,173.5 since 11-01, and your 5–8p ET statics median is 4,787.5 (n=4). Post tomorrow 5–8p ET.',
     postIdeas: [
-      'Restart with the confession TODAY 5–8p ET: dark since Sat 11-28 6:01p (last post 822 views, 0 comments) and your two best statics of the month are personal ones at 5–8p — 7,339 (11-06 7p) and 5,929 (11-15 6p). One personal static, not a listicle.',
-      'The volleyball sequel is still unfilmed: the 11-24 room reel did 7,626 views / 7 comments — 6.5x your 30d reels median of 1,173.5 (n=12) — and the 11-23 time-for-volleyball reel did 7,118. Two proven reels, same lane, no sequel yet.'
+      'The standard static, 5–8p ET: room statics since 11-01 median 2,402 (n=4) vs 1,815 for all statics — one boundary, one paragraph, no DM close.',
+      'Volleyball sequel still unfilmed: the 11-24 room reel did 7,626 views / 7 comments — 6.5x your 30d reels median of 1,173.5 (n=12) — and the 11-23 companion did 7,118. Two proven reels, same lane, no follow-up yet.'
     ]
   },
-  note: 'MORNING — overnight closers: Rowan’s mouse-brain reel (yesterday’s pick) closed at 32,120 / 6 comments, below his Nov median 36,930 — the shock-only mechanic didn’t hold. Bedros newest is 11-29 (218,278 views, right on his 201,744.5 median); his 11-12 reel is still the Nov outlier at 427,292. Meltzer posted twice overnight (9:01p and 2:00a ET) — mentor/annoying-honesty and a kindness short, 2,387 and 1,308 so far, normal pacing for his overnight slots. FOUNDERS: Drey’s midnight auto (folders/AI-edits) is at 79 views at 7a — every auto hits ~140 by settle; the noon directive from yesterday was not run, third straight day. Kevin did not post — dark 61h. ONE DECISION EACH TODAY: Drey — film the FlexiQuad-spine reel for the noon slot (payoff first, honest limits, no slogan). Kevin — the 30-second brotherhood confession, 5–8p ET, static or reel, offer in the last line only. Scan rotation this run: rowancheung, gerardadams, bedroskeuilian, davidmeltzer, liamottley — all returned 12/12. Provenance: lookalike stats = PUBLIC_PROXY (TokScript pull ~7:02a ET); founder stats = OFFICIAL_API (posts_all.csv 6:31a snapshot).'
+  note: 'EVENING — founders today (Zernio 6:01p pull): Drey posted 3 reels — midnight auto 85 views (settled, below his Nov median of 145.5), 11:01a hook-teaching 72, noon auto 133 (noon-slot median 140, n=17) — all misses, and the 11:01a post broke format: hashtags, “drop it below,” lowercase bait; it is the day’s worst. The FlexiQuad noon directive was not run again. Comment drought: 25 straight feed posts, 0 comments since 11-12. Kevin broke 69.2h of silence at 3:11p ET with a room reel — 92 views at 6:01p, 237 at 6:12p, 5 likes; too early for a verdict (30d reels median 1,173.5), but the register was pitch (“It’s time to win, baby, DM me”) — the exact DM close this morning said to drop. Theme right, register off. Scan this run: liamottley, davidmeltzer, rowancheung, all 12/12. NEW from the scan: Meltzer posted 5 reels in ~32h — the one hit was the values standard (13,917); the other four total 7,403 views. Volume is not his engine either. Liam is 12 days dark (newest 11-19, last-12 median 14,511) — Drey’s systems-proof lane has no fresh signal. ONE ADJUSTMENT TOMORROW: Drey — pull the hashtag/bait template out of the 11a slot and end the noon caption with a statement, not a question. Kevin — 5–8p ET, the standard/confession, no DM close. Provenance: lookalike stats = PUBLIC_PROXY (TokScript ~5:57p ET, transcripts for 3 reels); founder stats = OFFICIAL_API (Zernio REST 6:01p ET + 6:31a posts_all.csv).'
 }

@@ -21,6 +21,8 @@ OFFICIAL_API). Predictions are graded, never silently dropped.
 | 2026-11-27 AM | Kevin | Room-sequel reel filmed and posted 3–7p ET TODAY with the comment-ROOM close (Gerard's 11-24 mechanic) clears 2,000 @48h and draws ≥5 comments | >2,000 @48h AND ≥5 comments | medium | — |
 | 2026-12-01 AM | Drey | FlexiQuad-spine reel in the noon slot (cold-open payoff, one analogy, two real numbers, honest-limits close, no slogan) beats the noon-auto median 140 (n=17 since 11-01) and clears the template ceiling | >441 @48h | medium | — |
 | 2026-12-01 AM | Kevin | Brotherhood confession (Gerard 11-24 mechanic, own room story) posted 5–8p ET today clears the 5–8p statics median 2,730 (n=9) — if filmed as a reel instead, clears 2,000 (reels 30d median 1,173.5, n=12) | ≥2,730 @48h (static) / >2,000 (reel) | medium | — |
+| 2026-12-01 MO | Drey | Monthly pattern call: ship the noon slot as a STATIC (room/ranked-list spine, real receipt) instead of the template reel — statics median 363 (n=7) beats his reels median 148.5 (n=56), Mann-Whitney p=0.02 | >441 @48h (template ceiling) | high | — |
+| 2026-12-01 MO | Kevin | Monthly pattern call: his next 2 feed posts ship as statics (identity/room spine) and each clear 2× the reels median — statics median 2,004 (n=68) vs reels 857 (n=62), Mann-Whitney p<0.0001 | >1,714 @48h each | high | — |
 
 ## Graded
 

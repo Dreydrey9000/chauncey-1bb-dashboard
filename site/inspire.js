@@ -1,34 +1,34 @@
-// Daily inspiration brief — study → imitate → tweak (PM edition, 6:00p ET)
-// Generated 2026-12-01 evening by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, pulled ~5:57p ET, all three scanned profiles returned 12/12, transcripts pulled for 3 reels); founder stats = OFFICIAL_API (Zernio REST pull 6:01p ET + posts_all.csv 6:31a snapshot; today's midday posts not yet in CSV).
+// Daily inspiration brief — study → imitate → tweak (AM edition, 7:00a ET)
+// Generated 2026-12-02 morning by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, pulled ~7:00-7:12a ET; all three scanned profiles returned 12/12 after one rate-limit retry; transcripts pulled for 4 reels); founder stats = OFFICIAL_API (Zernio REST pull 7:11a ET + posts_all.csv 6:31a snapshot).
 window.INSPIRE = {
-  date: '2026-12-01 (PM)',
+  date: '2026-12-02 (AM)',
   drey: {
     reel: {
-      url: 'https://www.instagram.com/reel/Dgazzych5Bd/',
+      url: 'https://www.instagram.com/reel/DgQD3Yxxlz9/',
       who: 'rowancheung',
-      views: 7375,
-      comments: 1,
-      why: 'Rowan posted THIS at 3:12p ET — 7,375 views, 116 likes, 1 comment in ~2.8h (too fresh to rank against his Nov median of 42,703.5, n=8 — the mechanic is the lesson, not the number). Transcript pulled: a pure fact reel on the Deep Venture autonomous underwater robot — cold open on the payoff (a robot that works seven miles down with nobody driving it), two real numbers (550 pounds, 6,000 meters near Bermuda), plain mechanism (no tether, 3D seafloor maps), honest limits, application close. No face, no hook question, no hashtags. The fact carries it.'
+      views: 32598,
+      comments: 44,
+      why: 'His 11-27 Codex reel — 32,598 views, 44 comments. Views are below his recent median (40,588, n=9 since 11-20), but the comment rate is the story: 1.35 comments per 1,000 views vs 0.44 on his 97,737-view recent #1 and 0.70 on his 70,281 reel — roughly 3x the rate, the highest of his last nine. Transcript pulled: a personal itch (dark afternoon runs in NYC since daylight saving ended), a real app he built (sunlight-chasing route planner in Codex), each build step named plainly, one honest limit (shadows keep moving while you run), then ONE ask: comment Codex and I will send the link. No hook question, no hashtags — one artifact, one gate.'
     },
-    tweak: 'THE TWEAK — same spine, your proof: “This agent finished the job while I was at dinner.” One of your seven pocket agents, one real job it completed untethered, two real numbers, one honest limit (“to be clear, it still can’t…”), then stop. Statement close — no “What X?” question, no “Follow for” line. Grounds: your last 25 feed posts have 0 comments and the 17 noon autos since 11-01 carry 1 comment total (median 140); the question-plus-follow close has stopped earning anything. Your 10-27 room-pair (2,747 and 2,731 views) is still your all-time top two — filmed proof beats template talk.',
+    tweak: 'THE TWEAK — same spine, your proof: one real job one of your seven pocket agents actually finished (you already told it in the 11-29 caption — three agents out, three topics back). Show the artifact on screen, name one thing it still cannot do, then ONE gated close: comment [word] and I will send [the artifact]. Replace the question-plus-follow close with the gate. Grounds: 27 straight feed posts with 0 comments since 11-12, and the noon autos (n=18 since 11-01, median 137.5) earn nothing with the two-ask close — Rowan shows a concrete gate is what turns a viewer into a commenter.',
     postIdeas: [
-      'Statement-close test on the noon auto: 17 noon autos since 11-01, median 140 views, 1 comment total — end tomorrow’s noon caption with a flat statement and nothing after it.',
-      'Room-pair sequel: your top two posts ever are the 10-27 filmed-conversation reels (2,747 and 2,731) — 4.9x your ai_systems median of 183 (n=50). Film the next one with the payoff cold-opened in the first frame.'
+      'Comment-gate test at noon: the slot is flat (n=18, median 137.5) — keep the slot, change only the close to one gated ask (comment [word], I send [the artifact]). First comment ask since 11-12.',
+      'Room-pair sequel: your all-time top two are the 10-27 filmed-conversation reels (2,747 and 2,731 — 18.8x and 18.7x your ai_systems median of 146, n=37 since 11-01). Film the next one, cold-open the operator pain in frame 0, close with the same gate.'
     ]
   },
   kevin: {
     reel: {
-      url: 'https://www.instagram.com/reel/DgXujvJBDS5/',
-      who: 'davidmeltzer',
-      views: 13917,
-      comments: 17,
-      why: 'Meltzer’s 11-30 10:29a ET reel — 13,917 views, 371 likes, 17 comments: 3.72x his recent median (3,737.5, n=10) and his biggest hit of the week. Transcript pulled: one blunt values standard, held three ways — “Don’t do business with them. No matter the money, no matter the employee, no matter the partner.” ~40 seconds, talking head, the title IS the lesson. No story, no offer — the standard is the content.'
+      url: 'https://www.instagram.com/reel/DgaGto2hqPC/',
+      who: 'gerardadams',
+      views: 126324,
+      comments: 11,
+      why: 'Posted yesterday 8:38a ET — 126,324 views and 11 comments in ~23h, which is 0.99x his last-12 median (127,377.5): a normal Gerard morning, and that is the point. 40 seconds, one take, talking head. Transcript pulled: he wrote the thought down after church — can I stop long enough to trust the Lord — then said it plainly: survival mode vs spaciousness, fear-energy vs peace, slowing down as a leader superpower. The caption is the sermon (Am I driven by fear or led by faith); the reel is the man, not the preacher. Zero production cost.'
     },
-    tweak: 'THE TWEAK — borrow the standard, keep your calm: the one kind of person you won’t let in the room no matter what they’d pay. High character as the filter is the actual 1BB promise — say it in your register, not Meltzer’s bluntness. Faith/family frame, ~30 seconds, offer nowhere. A static version is your strongest form: statics median 1,815 vs reels 1,173.5 since 11-01, and your 5–8p ET statics median is 4,787.5 (n=4). Post tomorrow 5–8p ET.',
+    tweak: 'THE TWEAK — borrow the construction, keep your register: one thought you actually wrote down (journal, Bible margin, after a real moment), then say it to camera. The 1BB version: the operator who mistakes panic for progress — and what his family actually gets of him. Faith and family frame, 30–40 seconds, no offer, no DM close. If you are not filming today, post the same words as a static tonight 5–8p ET — your statics median in that window is 3,655, 2.0x your all-statics median (1,822, n=18 since 11-01).',
     postIdeas: [
-      'The standard static, 5–8p ET: room statics since 11-01 median 2,402 (n=4) vs 1,815 for all statics — one boundary, one paragraph, no DM close.',
-      'Volleyball sequel still unfilmed: the 11-24 room reel did 7,626 views / 7 comments — 6.5x your 30d reels median of 1,173.5 (n=12) — and the 11-23 companion did 7,118. Two proven reels, same lane, no follow-up yet.'
+      'The wrote-it-down static tonight, 5–8p ET: room statics since 11-01 median 2,406.5 (n=4) vs reels 1,070 (n=13) — the text carries, and the evening slot doubles it.',
+      'Volleyball sequel still unfilmed: the 11-23 and 11-24 room reels did 7,163 and 7,641 views (6.7x and 7.1x your reels median) — two proven reels, no follow-up in that lane. One filmed sequel beats three more statics.'
     ]
   },
-  note: 'EVENING — founders today (Zernio 6:01p pull): Drey posted 3 reels — midnight auto 85 views (settled, below his Nov median of 145.5), 11:01a hook-teaching 72, noon auto 133 (noon-slot median 140, n=17) — all misses, and the 11:01a post broke format: hashtags, “drop it below,” lowercase bait; it is the day’s worst. The FlexiQuad noon directive was not run again. Comment drought: 25 straight feed posts, 0 comments since 11-12. Kevin broke 69.2h of silence at 3:11p ET with a room reel — 92 views at 6:01p, 237 at 6:12p, 5 likes; too early for a verdict (30d reels median 1,173.5), but the register was pitch (“It’s time to win, baby, DM me”) — the exact DM close this morning said to drop. Theme right, register off. Scan this run: liamottley, davidmeltzer, rowancheung, all 12/12. NEW from the scan: Meltzer posted 5 reels in ~32h — the one hit was the values standard (13,917); the other four total 7,403 views. Volume is not his engine either. Liam is 12 days dark (newest 11-19, last-12 median 14,511) — Drey’s systems-proof lane has no fresh signal. ONE ADJUSTMENT TOMORROW: Drey — pull the hashtag/bait template out of the 11a slot and end the noon caption with a statement, not a question. Kevin — 5–8p ET, the standard/confession, no DM close. Provenance: lookalike stats = PUBLIC_PROXY (TokScript ~5:57p ET, transcripts for 3 reels); founder stats = OFFICIAL_API (Zernio REST 6:01p ET + 6:31a posts_all.csv).'
+  note: 'MORNING. Scan this run: rowancheung, bedroskeuilian, gerardadams — all 12/12 (bedros and gerard needed one rate-limit retry, both clean on the second call). NEW: Rowan comment-gate reel pulled 44 comments (1.35 per 1,000) — the mechanic for Drey’s 27-post comment drought; Bedros posted fresh 12-01, already 183,284 (0.91x his last-12 median of 201,829.5), and his 11-12 collab with fitbodybootcamp is 432,989 — 2.15x his median and his recent #1, a two-person talking-head, not solo; Gerard’s funnel lives in captions, not reels (11-30 caption offered The Forge ending that night). liamottley: still dark, 13 days (newest 11-19) — the systems-proof lane has no fresh signal. Founders (Zernio 7:11a pull): Drey yesterday — the 11a hook-teaching reel settled at 77 views (his weakest post since 11-01), hashtags still on it; the noon auto settled at 135 with 0 comments and still ends follow for AI systems instead of hiring an employee — the statement-close directive was not run. Kevin — the 3:11p room reel settled at 354 views, 10 likes, 0 comments, with the DM close still attached. ONE DECISION TODAY: Drey — tomorrow’s noon reel ends with one comment gate, not question-plus-follow. Kevin — the wrote-it-down reel (or tonight’s 5–8p static), no DM close. Provenance: lookalike stats = PUBLIC_PROXY (TokScript ~7:00–7:12a ET, transcripts for 4 reels); founder stats = OFFICIAL_API (Zernio REST 7:11a ET + posts_all.csv 6:31a snapshot).'
 }

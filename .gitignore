@@ -1,2 +1,5 @@
 __pycache__/
 .prev_day/
+tmp_*
+hermes-verify-*
+hermes-diag-*

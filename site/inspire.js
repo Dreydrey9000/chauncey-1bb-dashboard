@@ -26,7 +26,7 @@ window.INSPIRE = {
     },
     tweak: 'THE TWEAK — same construction, your register: intentions vs commitments. The operator who intends to be present for his family vs the one who puts it on the calendar with a number on it. Calm coach, faith-and-family frame, 60–75 seconds, one take. Close: write down one measurable thing — a comment close, not a DM close. DECISION: film it this morning; post 10a–12p ET (Bedros’ slot — your 11-24 10:50a room reel did 7,727, your best recent post) or your 5–8p window if the morning slips.',
     postIdeas: [
-      'The intentions-to-measurable reel: reels median 843 (n=15 since 11-01) and your last two on-camera room reels did 7,727 and 7,207 — 9.2x and 8.6x. Your 1:29p partner reel yesterday drew 4 comments — the only one of your last four feed posts to draw any — a close aimed at the viewer is the comment mechanic.',
+      'The intentions-to-measurable reel: reels median 843 (n=15 since 11-01) and your two best recent reels are the 11-24 room reel (7,727) and the 11-23 life reel (7,207) — 9.2x and 8.5x. The comment mechanic is already proven in your room lane: the 11-04 room reel drew 53 comments at 4,812 views, while your last four feed posts drew 4, 0, 0, 0.',
       'Tonight 5–8p static sequel to last night’s confession static (621 views at ~12h): same lane, one concrete habit to bring back today. 5–8p statics median 3,006.5 (n=6 since 11-01); statics median 1,784 (n=19) vs reels 843.'
     ]
   },

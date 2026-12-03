@@ -25,6 +25,8 @@ OFFICIAL_API). Predictions are graded, never silently dropped.
 | 2026-12-01 MO | Kevin | Monthly pattern call: his next 2 feed posts ship as statics (identity/room spine) and each clear 2× the reels median — statics median 2,004 (n=68) vs reels 857 (n=62), Mann-Whitney p<0.0001 | >1,714 @48h each | high | — |
 | 2026-12-03 AM | Drey | The noon auto slot ships today as an artifact-demo reel (pocket agent finishing a real job on screen, one honest limit, ONE comment gate, no slogan/hashtags) — beats the noon-auto median 137.5 (n=18 since 11-01) and draws ≥1 comment (28 straight feed posts at 0 comments since 11-12) | >137.5 @48h AND ≥1 comment | medium | — |
 | 2026-12-03 AM | Kevin | Intentions-vs-commitments reel (Bedros construction, calm-coach register, comment close, no DM) posted 10a–12p or 5–8p ET today beats 2x his reels median (843, n=15 since 11-01) | >1,686 @48h | medium | — |
+| 2026-12-03 PM | Drey | Killing the 11a slot: the auto returns to NOON tomorrow as the artifact-demo (agent finishing a real job, cost named, one honest limit, "here's the exact setup" comment gate, no hashtags/slogan) — beats the 11a-slot median 85 (n=3: 85, 116, 61) and the noon-auto median 137.5 (n=18 since 11-01) | >137.5 @48h AND ≥1 comment | medium | — |
+| 2026-12-03 PM | Kevin | Intentions-vs-commitments reel (unshipped from this morning) filmed in the morning and posted 10a–12p ET tomorrow beats 2x his reels median (843, n=15 since 11-01) | >1,686 @48h | medium | — |
 
 ## Graded
 

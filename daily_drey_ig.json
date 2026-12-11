@@ -1,168 +1,180 @@
 {
  "dailyData": [
   {
-   "date": "2026-10-02",
-   "postCount": 0,
+   "date": "2026-12-07",
+   "postCount": 2,
    "platforms": {
-    "instagram": 0
+    "instagram": 2
    },
    "platformMetrics": {
     "instagram": {
-     "impressions": 20,
-     "reach": 28,
+     "impressions": 421,
+     "reach": 315,
      "likes": 0,
      "comments": 0,
-     "shares": 0,
+     "shares": 1,
      "saves": 0,
      "clicks": 0,
-     "views": 20,
-     "postCount": 0
+     "views": 421,
+     "postCount": 2
     }
    },
    "metrics": {
-    "impressions": 20,
-    "reach": 28,
+    "impressions": 421,
+    "reach": 315,
     "likes": 0,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saves": 0,
     "clicks": 0,
-    "views": 20
+    "views": 421
    }
   },
   {
-   "date": "2026-10-03",
-   "postCount": 0,
+   "date": "2026-12-08",
+   "postCount": 5,
    "platforms": {
-    "instagram": 0
+    "instagram": 5
    },
    "platformMetrics": {
     "instagram": {
-     "impressions": 56,
-     "reach": 36,
-     "likes": 3,
-     "comments": 0,
+     "impressions": 1280,
+     "reach": 1041,
+     "likes": 0,
+     "comments": 7,
      "shares": 0,
      "saves": 0,
      "clicks": 0,
-     "views": 56,
-     "postCount": 0
+     "views": 1280,
+     "postCount": 5
     }
    },
    "metrics": {
-    "impressions": 56,
-    "reach": 36,
-    "likes": 3,
-    "comments": 0,
+    "impressions": 1280,
+    "reach": 1041,
+    "likes": 0,
+    "comments": 7,
     "shares": 0,
     "saves": 0,
     "clicks": 0,
-    "views": 56
+    "views": 1280
    }
   },
   {
-   "date": "2026-10-04",
-   "postCount": 0,
+   "date": "2026-12-09",
+   "postCount": 2,
    "platforms": {
-    "instagram": 0
+    "instagram": 2
    },
    "platformMetrics": {
     "instagram": {
-     "impressions": 62,
-     "reach": 40,
+     "impressions": 637,
+     "reach": 552,
+     "likes": 0,
+     "comments": 6,
+     "shares": 0,
+     "saves": 1,
+     "clicks": 0,
+     "views": 637,
+     "postCount": 2
+    }
+   },
+   "metrics": {
+    "impressions": 637,
+    "reach": 552,
+    "likes": 0,
+    "comments": 6,
+    "shares": 0,
+    "saves": 1,
+    "clicks": 0,
+    "views": 637
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "postCount": 4,
+   "platforms": {
+    "instagram": 4
+   },
+   "platformMetrics": {
+    "instagram": {
+     "impressions": 907,
+     "reach": 744,
      "likes": 1,
-     "comments": 0,
-     "shares": 0,
+     "comments": 4,
+     "shares": 1,
      "saves": 0,
      "clicks": 0,
-     "views": 62,
-     "postCount": 0
+     "views": 907,
+     "postCount": 4
     }
    },
    "metrics": {
-    "impressions": 62,
-    "reach": 40,
+    "impressions": 907,
+    "reach": 744,
     "likes": 1,
-    "comments": 0,
-    "shares": 0,
+    "comments": 4,
+    "shares": 1,
     "saves": 0,
     "clicks": 0,
-    "views": 62
+    "views": 907
    }
   },
   {
-   "date": "2026-10-05",
-   "postCount": 0,
+   "date": "2026-12-11",
+   "postCount": 8,
    "platforms": {
-    "instagram": 0
+    "instagram": 8
    },
    "platformMetrics": {
     "instagram": {
-     "impressions": 39,
-     "reach": 23,
-     "likes": 1,
-     "comments": 0,
+     "impressions": 1043,
+     "reach": 814,
+     "likes": 0,
+     "comments": 3,
      "shares": 0,
      "saves": 0,
      "clicks": 0,
-     "views": 39,
-     "postCount": 0
+     "views": 1043,
+     "postCount": 8
     }
    },
    "metrics": {
-    "impressions": 39,
-    "reach": 23,
-    "likes": 1,
-    "comments": 0,
+    "impressions": 1043,
+    "reach": 814,
+    "likes": 0,
+    "comments": 3,
     "shares": 0,
     "saves": 0,
     "clicks": 0,
-    "views": 39
-   }
-  },
-  {
-   "date": "2026-10-06",
-   "postCount": 0,
-   "platforms": {
-    "instagram": 0
-   },
-   "platformMetrics": {
-    "instagram": {
-     "impressions": 51,
-     "reach": 35,
-     "likes": 3,
-     "comments": 0,
-     "shares": 0,
-     "saves": 0,
-     "clicks": 0,
-     "views": 51,
-     "postCount": 0
-    }
-   },
-   "metrics": {
-    "impressions": 51,
-    "reach": 35,
-    "likes": 3,
-    "comments": 0,
-    "shares": 0,
-    "saves": 0,
-    "clicks": 0,
-    "views": 51
+    "views": 1043
    }
   }
  ],
  "platformBreakdown": [
   {
    "platform": "instagram",
-   "postCount": 0,
-   "impressions": 228,
-   "reach": 162,
-   "likes": 8,
-   "comments": 0,
-   "shares": 0,
-   "saves": 0,
+   "postCount": 21,
+   "impressions": 4288,
+   "reach": 3466,
+   "likes": 1,
+   "comments": 20,
+   "shares": 2,
+   "saves": 1,
    "clicks": 0,
-   "views": 228
+   "views": 4288
   }
- ]
+ ],
+ "totals": {
+  "postCount": 21,
+  "impressions": 4288,
+  "reach": 3466,
+  "likes": 1,
+  "comments": 20,
+  "shares": 2,
+  "saves": 1,
+  "clicks": 0,
+  "views": 4288,
+  "engagement": 24
+ }
 }

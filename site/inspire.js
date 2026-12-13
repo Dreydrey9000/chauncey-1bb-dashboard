@@ -1,34 +1,34 @@
-// Daily inspiration brief — study → imitate → tweak (AM edition, 7:00a ET)
-// Generated 2026-12-13 morning by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, pulled 7:01–7:05a ET; 5 of 5 attempted profiles returned full data — rowan/liam/bedros/meltzer/gerard, no retries). Founder stats = OFFICIAL_API (Zernio REST, 6:31a posts_all.csv snapshot). Every median/ratio/count quoted was computed by script against THIS run’s pulls (tmp stats 12-13 AM).
+// Daily inspiration brief — study → imitate → tweak (PM edition, 6:00p ET)
+// Generated 2026-12-13 evening by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, pulled 6:01–6:03p ET; 5 of 5 attempted profiles returned full data — rowan/liam/bedros/meltzer/gerard, no retries). Founder stats = OFFICIAL_API (Zernio REST, 6:04p posts pull + 6:05p daily-metrics cross-check). Every median/ratio/count quoted was computed by script against THIS run’s pulls (pm_calc_1213.py).
 window.INSPIRE = {
-  date: '2026-12-13 (AM)',
+  date: '2026-12-13 (PM)',
   drey: {
     reel: {
       url: 'https://www.instagram.com/reel/Dg0a6_xBqt_/',
       who: 'rowancheung (contrast lane)',
-      views: 48232,
-      comments: 9,
-      why: 'Rowan’s 12-11 post (1:55p) is the only object in your lane still climbing: 48,232v/9c = +11,808 views overnight, now 1.38x his non-swing median (34,928.5, n=8) — while the big swings plateaued (his 12-08 swing +2,545 to 331,593v/74c = 9.49x; Bedros’ 10:48a monster +246 to 364,735v/81c). Nothing else new in the lane: Bedros’ 10:34p sits at 6,017v/10c; Liam dark 9 days.'
+      views: 50720,
+      comments: 10,
+      why: 'Rowan’s 12-11 post is still the only object in your lane climbing on a dead Sunday: 50,720v/10c = +2,488 since the 7a brief, 1.43x his non-swing Dec median (35,569, n=8). The big swings barely moved: his 12-08 +1,919 to 333,512v/74c; Bedros’ 12-11 +189v/+31c to 364,924v/112c. Nobody in your lane posted today; Liam is dark 9 days.'
     },
-    tweak: 'THE TWEAK: no new lane signal overnight — the standing call holds. Steal the structure, not the topic, and make it PROOF: opinion first line in reel #13’s lane (the slot run’s only comment, your first feed comment in 29 days), frame 0 shows one real job your agent finished with the number on it, one plain analogy, one honest limit, question close. No hashtags — reel #14 carried four.',
+    tweak: 'THE TWEAK: no new lane signal, so the standing call holds — but the blocker is operational. The static-instead-of-reel decision has gone unshipped two days straight while the 11a auto keeps shipping hashtag teaching reels (the run is 15 reels, median 115, one comment). Tonight’s real move: load the artifact-demo STATIC into the 11a queue — opinion first line, one real job your agent finished with the number on frame 0, one plain analogy, one honest limit, question close, zero hashtags (reel #15 carried four).',
     postIdeas: [
-      'TODAY’S ONE DECISION: intercept the 11a auto and ship the artifact demo AS A STATIC — opinion first line, receipt on frame 0, plain analogy, honest limit, question close, no hashtags. The slot run is 14 teaching reels at median 116 with exactly one comment among them; statics median 363 (n=3) = 2.63x the reels median 138 (n=50). Reel #14 read 112v/0c at ~19.5h = 0.81x: MISS so far, final verdict Monday 11a.',
-      'If a reel must ship: the first job you were scared to hand off — confession shape. Your five commented feed posts since 11-01 are all opinion/story/proof (1,959v/2c, 1,695v/3c, 118v/1c); hook-teaching has never drawn one.'
+      'TODAY: teaching reel #15 (11a auto, 4 hashtags) read 113v/0c/0l at 7.1h = 0.82x the reels median 138 (n=50): MISS so far, verdict Monday 11a. It is 10 views ahead of reel #14’s same-age 103v, but #14 matured to just 113v at 31.1h (+1 view since 7a) — settled MISS.',
+      'TOMORROW’S ONE ADJUSTMENT: change the queue, not the decision — the artifact-demo static goes INTO the 11a slot (statics median 363, n=3, vs reels 138). If a reel ships anyway: the first job you were scared to hand off — confession shape; teaching reels have never drawn a comment.'
     ]
   },
   kevin: {
     reel: {
       url: 'https://www.instagram.com/reel/DgxjTxeBDTg/',
       who: 'gerardadams',
-      views: 125148,
+      views: 126260,
       comments: 81,
-      why: 'Gerard’s 12-10 reel is the fresh anchor in your rotation: 125,148v/81c, +756 overnight — 11 of his last 12 reels sit between 92k and 166k views (the one miss: a 2,216v outlier on 11-21). The ask-mechanic object is unchanged: Meltzer’s gated reel is stuck at 209c (1,432v, 14.6% rate) while his eight ungated reels since 12-09 drew 1–8 comments each.'
+      why: 'Gerard double-posted this afternoon — 11:55a at 5,482v/2c (6.2h) and 1:21p at 2,481v/5c (4.8h) — both too young to judge (earlier this month a Gerard post that read 1,116v at 2h sat at 91,563v by 26h), so his 12-10 anchor stays the object: 126,260v/81c, and his last ten mature reels sit between 92,651 and 165,797 views. The ask-mechanic object is unchanged: Meltzer’s gated reel 209c (13.96% of 1,497v) vs his eight ungated since 12-09 at 1–8c.'
     },
-    tweak: 'THE TWEAK: your register, one promise. Ep3 in the maturing faith/family lane with ONE explicit close — comment ROOM and I’ll send you the five questions I ask before a hard season.',
+    tweak: 'THE TWEAK: your register, one promise — ep3 in the maturing faith/family lane with ONE explicit close: comment ROOM and I’ll send you the five questions I ask before a hard season. Reach is proven (ep1 matured 2,765v = 3.07x the reels median 900, n=21); the gate is the only missing piece (Meltzer ungated 1–8c vs gated 209c).',
     postIdeas: [
-      'TODAY’S ONE DECISION: film ep3 this morning, post 10a–12p. Reach is proven (ep1 2,765v at ~47h = 3.07x the reels median 900, n=21; the travel reel’s question close drew 8c — your best comment count since 11-24’s 9c); the explicit ask is the only missing piece (Meltzer ungated 1–8c vs gated 209c). Yesterday’s ungated ep2 read 174v/2l/0c at ~19.5h = 0.19x: MISS so far.',
-      'Hold the morning static to story beats: yesterday’s 12:07p mirror read 918v/6l/0c = 0.51x the statics median 1,801 (n=25) — the framing beat works, the number didn’t.'
+      'TODAY: the 5:25p identity reel (fear/avoidance) is too young to call — 63v/1l at 0.7h, but retention is your best in days (13.4s avg watch, 34.2% skip); re-check at the 6:31a refresh. Yesterday matured: ungated ep2 194v/2l/0c at 31.1h = 0.22x the reels median 900 (n=21): MISS. The 12:07p static 1,030v/6l/0c = 0.57x the statics median 1,804 (n=25) but 5.31x the same-day reel — statics > reels held again.',
+      'TOMORROW: ep3 with the comment-ROOM gate in the 10a–12p window, paired with a 12p static mirror — yesterday the static outdrew the reel 5.31x.'
     ]
   },
-  note: 'MORNING EDITION, SUNDAY 7:00a ET. Overnight verdicts (OFFICIAL_API, 6:31a snapshot): DREY — reel #14 (agent-list teaching reel, 4 hashtags) read 112v/0c at ~19.5h = 0.81x the reels median 138 (n=50): MISS so far, final verdict Monday 11a; it is the 14th straight slot teaching reel (run median 116, exactly one comment — reel #13’s lane-shift). KEVIN — two posts yesterday: the 11a mind-input reel 174v/2l/0c = 0.19x the reels median 900 (n=21): MISS; the 12:07p static 918v/6l/0c = 0.51x the statics median 1,801 (n=25): MISS — both young, verdict at 48h. Scan: the quietest morning in weeks — nobody in either lane posted overnight; the live object is Rowan’s 12-11 post (+11,808 overnight to 48,232v) while both big swings plateaued (Bedros 10:48a +246; Rowan 12-08 +2,545). 40 live predictions (2 logged this morning); the Sunday weekly review grades the open book at 9a. All posts pending human approval.'
+  note: 'EVENING EDITION, SUNDAY 6:08p ET — compact delta. Scan (PUBLIC_PROXY, 6:01p pull): quietest lane day in weeks — Rowan, Bedros, Meltzer and Liam (dark 9 days) posted nothing; the only new thing is Gerard’s double-post (11:55a 5,482v/2c; 1:21p 2,481v/5c — both young, verdict at the morning refresh). Live objects: Rowan 12-11 +2,488 today to 50,720v/10c; Bedros 12-11 +31c to 364,924v/112c; Meltzer’s gate steady at 209c (13.96%); Gerard’s 12-10 anchor 126,260v/81c. ONE ADJUSTMENT FOR TOMORROW (Drey): change the queue, not the decision — load the artifact-demo static into the 11a slot tonight. Founder stats OFFICIAL_API; two predictions logged tonight. All posts pending human approval.'
 };

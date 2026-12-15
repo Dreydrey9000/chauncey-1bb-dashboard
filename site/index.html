@@ -239,7 +239,7 @@ function inspireHTML(founder){
   const I = window.INSPIRE;
   if(!I) return '';
   const one = f => { const s = I[f]; return `<div class="insp ${f}">
-    <div class="rl"><b>IMITATE: <a href="${s.reel.url}" target="_blank" rel="noopener">${s.reel.who}</a></b><span>${s.reel.views} views · ${fmt(s.reel.comments)} comments</span></div>
+    <div class="rl"><b>IMITATE: <a href="${s.reel.url}" target="_blank" rel="noopener">${s.reel.who}</a></b><span>${typeof s.reel.views === 'number' ? s.reel.views.toLocaleString() + ' views' : String(s.reel.views)} · ${fmt(s.reel.comments)} comments</span></div>
     <p><b style="color:var(--cream)">Why this one:</b> ${s.reel.why}</p>
     <div class="tweak"><b>The tweak:</b> ${s.tweak}</div>
     <p style="margin-bottom:2px"><b style="color:var(--cream)">Post next (data-backed):</b></p>

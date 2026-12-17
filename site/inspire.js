@@ -1,34 +1,34 @@
-// Daily inspiration brief — study → imitate → tweak (AM edition, 7:00a ET)
-// Generated 2026-12-17 morning by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, ~11:50a ET pull after two rate-limit backoffs — 3 of 4 scan profiles returned FULL data incl. views: liamottley, bedroskeuilian, gerardadams; davidmeltzer excluded, not verified: rate-limited on 3 attempts. Founder stats = OFFICIAL_API (Zernio REST ~7:00a 3-day pull + fresh overlay + ~11:50a single-day check). Every median/ratio/count quoted was computed by script against THIS run's pulls (am_pull_1217.py, am_calc_1217.py, am_final_1217.py, lk_pull_1217.py).
+// Daily inspiration brief — study → imitate → tweak (PM edition, 6:00p ET)
+// Generated 2026-12-17 evening by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, ~6:05p ET pull — 4 of 4 profiles returned data, but the VIEWS field gapped provider-wide tonight: every row views=0 while likes/comments stayed live and fresh posts accrued; scan judged on comments/likes only, never on those views). Founder stats = OFFICIAL_API (Zernio REST 6p 3-day pull with full captions). Every median/ratio/count quoted was computed by script against THIS run’s pulls (pm_pull_1217.py, pm_look_1217.py, pm_calc_1217.py, pm_predraft_1217.py).
 window.INSPIRE = {
-  date: '2026-12-17 (AM)',
+  date: '2026-12-17 (PM)',
   drey: {
     reel: {
-      url: 'https://www.instagram.com/reel/Dg76q2ksQtn/',
+      url: 'https://www.instagram.com/reel/DhD-1J3yFVH/',
       who: 'bedroskeuilian',
-      views: 309636,
-      comments: 106,
-      why: 'Bedros’s 12-14 “hypnotic rhythm” reel — Napoleon Hill, Outwitting the Devil — is at 309,636v/6,317l/106c at ~67h. Mechanic: name a pattern after a known teacher, opinion first (“Most people live in a state of negative hypnotic rhythm”), one-line promise of the fix (“making winning automatic”). 4 of his newest 6 reels are over 300k; his 12-reel median views = 265,712. Views are BACK this run (no provider gap).'
+      views: 'unavailable (provider gap)',
+      comments: 27,
+      why: 'Bedros posted TODAY at 3:02p ET — the karmic-debt ledger: “Pay back your karmic debt. You can’t run from it. Stack up your goodwill bank account through service.” 2,875 likes + 27 comments in ~3h (young — re-check AM; his 12-reel comment median is 81.5, this tracks). Views unavailable: provider gap hit all 4 scan profiles tonight. Mechanic: an invisible LEDGER of debt + imperative open + a concrete accounting metaphor anyone can picture.'
     },
-    tweak: 'THE TWEAK: swap borrowed authority for your own receipt. Frame 0: the pattern YOU repeated for weeks until you named it (the workflow leak you actually fixed this week — e.g. trusting the agent summary instead of checking the output), the plain-analogy version, ONE real number on screen, one honest limit, question close. Zero hashtags, zero slogan.',
+    tweak: 'THE TWEAK: swap his spiritual ledger for your workflow ledger. Frame 0: “Every AI output you ship without checking is a withdrawal. Every verified build is a deposit.” One real number on screen [verified result], one honest limit, question close: “What’s the biggest withdrawal on your ledger?” Zero hashtags, zero slogan.',
     postIdeas: [
-      'FILMING DECISION TODAY: the 11a slot was STILL unshipped at 11:50a — ship it as the QUESTION-OPEN REEL, face on camera: a real operator question in quotes at frame 0, the receipt under it, question close. Why: your opinion spine just won views — reel #17 212v = 1.80x the Dec reels median 118 (n=17), 1.53x the fresh median 139 (n=53), 3rd-best Dec reel — but 17 Dec reels have drawn exactly 1 comment; the direct-address question layer is the missing mechanic (Bedros runs it to 106c).',
-      'REEL #17 VERDICT (43.8h): views BEAT (212v/0c), comment MISS — 1 comment total across 17 Dec reels; 0-comment feed streak now 4. Statics since 11-01 median 365 (n=3) stays the fallback lane if a static fires instead: >365 AND ≥1 comment.'
+      'FRIDAY 11a — SHIP THE QUESTION-OPEN REEL: 3 briefs unshipped, today was stories only. A real operator question in quotes at frame 0, the receipt under it, face on camera, zero hashtags, question close. Why: reel #17 settled at 214v/0c = 1.81x the Dec reels median 118 (n=17) — the opinion spine WINS views — but 17 Dec reels have drawn exactly 1 comment, while your question/story lane draws them (today: 91v/2c and 122v/2c — 3 of your last 10 stories drew comments).',
+      'If filming is impossible, the question ships as a STATIC (question in quotes line 1 + receipt under it) — all-history statics median 363.5 (n=6), none shipped since 11-16. Beat that AND draw a comment.'
     ]
   },
   kevin: {
     reel: {
-      url: 'https://www.instagram.com/reel/DhA3uNuBMdQ/',
+      url: 'https://www.instagram.com/reel/DhDp5dtBG0-/',
       who: 'gerardadams',
-      views: 101529,
-      comments: 82,
-      why: 'Gerard’s 6-second micro-clip (12-16, 10:07a ET) matured overnight: 101,529v/82c at 20.9h (was 56c at 8h last night). His 12-reel comment median = 91. The caption carries the whole mechanic: one commitment line (“Two weeks until 2027. Still rowing. Still growing.”) + ONE question (“What’s ONE commitment you’re keeping before this year ends?”). Production cost: near zero.'
+      views: 'unavailable (provider gap)',
+      comments: 34,
+      why: 'Gerard posted TODAY at 11:55a ET: “Send this to a brother. I want to see you win. Not just in business, but in the battles you don’t talk about.” 34 comments at ~6.2h (his 12-reel comment median is 85 — on pace). Views unavailable: provider gap. Mechanic: the direct send-this share ask + brotherhood care; the ASK does the distribution work, production cost near zero.'
     },
-    tweak: 'THE TWEAK: your midnight test shipped the same 6-second vessel with an EMPTY caption — the clip isn’t the mechanic, the caption is. Reshoot in 60 seconds: family/room shot, 6s, caption = one verse line + “What’s ONE commitment you’re keeping before the year ends? Comment ROOM and I’ll send you the five questions I ask before a hard season.” One take, no edit, the gate is the close.',
+    tweak: 'THE TWEAK: your best December comment reel is the 12-11 brotherhood confession (8c) — same vessel, one take: “Send this to a brother who’s carrying something he won’t name.” And the caption IS the mechanic: your midnight 6s clip shipped with an EMPTY caption and died at 111v/0c = 0.25x. Caption = the brotherhood line + “comment ROOM and I’ll send you the five questions I ask before a hard season.”',
     postIdeas: [
-      'FILMING DECISION TODAY: 10a–12p is closing — ship the gated micro-clip now if filmable; otherwise the 12p default is the people-in-frame static, your strongest lane right now: family 💎 3,559v/1c = 2.42x the Dec statics median 1,471 (n=13), “harder living a lie” 1,573v/4c = 1.07x with comments. Skip AI-tool statics: the 5-prompts post finished 680v/0c = 0.46x — AI-tool content is Drey’s lane and the data keeps saying so.',
-      'BEATS/MISSES (OFFICIAL_API): family static BEAT and still compounding (2.42x); “lie” static 1.07x + 4 comments; 5-prompts AI static 0.46x MISS; midnight 6s reel 110v/0c at 6.7h = 0.24x — young, verdict at 48h. All 29 December comments came from people-in-frame/story rows (2c, 5c, 3c, 1c, 4c, 6c, 8c); zero from teaching/abstract.'
+      'FRIDAY 10a–12p — CAPTION-FIRST micro-clip: the 6s vessel is NOT the problem (36% completion, 2,158ms on a 6.0s clip, vs your 25% median) — the empty caption is (111v/0c, flat 110→111 all day). Same one-take clip, caption carries the whole mechanic: one brotherhood line + the comment-ROOM gate. Meltzer’s gate holds 209c while his nine ungated reels after the 12-09 gate all sit at 2–9c.',
+      'Or default to the people-in-frame STATIC — your two 12-16 statics are still compounding tonight: family 4,046v/1c = 2.75x the statics median 1,471 (n=13); “harder living a lie” 2,978v/5c = 2.02x and +1,405 views today alone. Statics beat your reels median 3.28x this month; your last 4 reels all drew 0 comments — the only commented reel in the last 6 is the 12-11 brotherhood confession (8c).'
     ]
   },
-  note: 'MORNING EDITION, THURSDAY 12-17 — this run shipped late: TokScript rate-limited the whole scan batch twice (4- and 5-minute backoffs); full data landed ~11:50a ET with views restored (no provider gap this pull). Scan (PUBLIC_PROXY): 3 of 4 — bedroskeuilian, gerardadams, liamottley; davidmeltzer excluded, not verified (3 failed attempts). Liam is dark 13 days (newest 12-04, 9,818v/7c). Bedros posted nothing since 12-14; his 12-11 “you own a job” reel is at 366,103v/117c. Founder stats = OFFICIAL_API (Zernio REST, 7:00a + fresh overlay). All posts pending human approval.'
+  note: 'EVENING EDITION 12-17 — compact delta. DREY: no feed post today (11a QUESTION-OPEN unshipped 3rd brief; stories only, two drew comments). KEVIN: midnight 6s clip flatlined 111v/0c = 0.25x median 449 (48h verdict 12-19 but locked MISS barring overnight surge); 10:44a story 318v/4c instead of the gated reel; his Dec feed comment count is 30 and ALL of it came from people/statics + the two brotherhood reels. SCAN (PUBLIC_PROXY, ~6:05p): views gapped provider-wide tonight (all 4 profiles views=0, likes/comments live) — judged on comments only. NEW today: Bedros 3:02p ET (2,875l/27c at ~3h) and Gerard 11:55a ET (34c at ~6.2h); Meltzer quiet since 12-16, his 12-09 gate still holds 209c vs 2–9c on nine ungated reels since; rowancheung’s reel lane is dark 5 months (newest 2026-07-27). Founder stats OFFICIAL_API (Zernio 6p pull). All posts pending human approval.'
 };

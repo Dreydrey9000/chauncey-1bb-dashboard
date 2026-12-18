@@ -48,7 +48,8 @@ med_d1 = med([v for _, v, _, _ in d1])
 print(f"  DREY Dec-reels (12-01+) median={med_d1!r} n={len(d1)} comments_total={sum(c for _,_,c,_ in d1)}")
 
 # Drey streak enumeration (days without feed post + streak composition)
-last_d = to_et(next((r['ts'] for r in rows if r['account'] == 'drey_ig' and r['url'] and '/stories/' not in r['url']), None))
+d_feed_all = [r for r in rows if r['account'] == 'drey_ig' and r['url'] and '/stories/' not in r['url']]
+last_d = to_et(d_feed_all[-1]['ts'])
 print(f"\nDrey last feed post: {last_d.strftime('%m-%d %H:%M ET')} -> {(now-last_d).total_seconds()/86400:.2f} days ago")
 dre_recent = [r for r in rows if r['account']=='drey_ig' and r['url'] and '/stories/' not in r['url']]
 dre_streak = [r for r in dre_recent if (to_et(r['ts']) and to_et(r['ts']) >= datetime(2026,12,15,11,tzinfo=ET))]

@@ -1,0 +1,163 @@
+{
+ "accounts": [
+  {
+   "_id": "6a1c7e1e2b2567671a7f25ee",
+   "profileId": "6a1c7e15ddae9b125c09b44b",
+   "isActive": true,
+   "platform": "instagram",
+   "username": "itisdrey",
+   "displayName": "Drey | AI Tools for Entrepreneurs",
+   "profilePicture": "https://scontent-hel3-1.xx.fbcdn.net/v/t51.82787-15/763588144_18609759007063883_8729379721618687048_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=noojJRh1ujAQ7kNvwGSoBN9&_nc_oc=Adr3PtNbuj8bQGekZBE4V0haWrzacOh11bVxp1oIvcJABl388K6x5WAMKbv6AmalNVc&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=sn01aEwUCB9iJSJirccQmg&oh=00_AQW9o6z4w8dsi9dHWC2FiXUQupN9kp302D3u7EoHvVM4LA&oe=6B2A84E1",
+   "currentFollowers": 8101,
+   "lastUpdated": "2026-12-18T03:08:52.898Z",
+   "growth": -9,
+   "growthPercentage": -0.11,
+   "dataPoints": 14,
+   "accountStats": {
+    "followsCount": 4743,
+    "mediaCount": 223
+   }
+  },
+  {
+   "_id": "6a1c97b22b2567671a7ff845",
+   "profileId": "6a1c974bef50f100a7678591",
+   "isActive": true,
+   "platform": "instagram",
+   "username": "kclavier",
+   "displayName": "Kevin Clavier | Business Owners Club",
+   "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/869950630_18652311397040713_8680827610745595371_n.jpg?stp=dst-jpg_s240x240_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GKZk2jNJgg_rLURCAOvl5A64fnh4bmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43ODYuQzMifQ%3D%3D&_nc_ohc=lE7SpQUm0TIQ7kNvwH4mY5p&_nc_oc=Adq1-5KCRpbM-ZnFrWU0HgFHcxGywSH4tVxQqTU3rES3yai4qXYTWoaUbJolQppi0YE&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=0QqeMFjH9JUfghNUrbqEAw&_nc_tpa=Q5bMBQIeJ5mdvgA-0EwWAZcbBbXjLb8mCUhiUXO-8GveEqHDpR27R5z1ellbzZynBZyPwTvcLoJr_HqlDg&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVJOIvYCxGgBf9BDqt4hrxNfqY3D2KRPuvIbYHivAM9NA&oe=6B2A8C74",
+   "currentFollowers": 15387,
+   "lastUpdated": "2026-12-18T03:09:59.444Z",
+   "growth": -25,
+   "growthPercentage": -0.16,
+   "dataPoints": 14,
+   "accountStats": {
+    "followsCount": 837,
+    "mediaCount": 1268
+   }
+  }
+ ],
+ "stats": {
+  "6a1c7e1e2b2567671a7f25ee": [
+   {
+    "date": "2026-12-05",
+    "followers": 8110
+   },
+   {
+    "date": "2026-12-06",
+    "followers": 8106
+   },
+   {
+    "date": "2026-12-07",
+    "followers": 8108
+   },
+   {
+    "date": "2026-12-08",
+    "followers": 8108
+   },
+   {
+    "date": "2026-12-09",
+    "followers": 8108
+   },
+   {
+    "date": "2026-12-10",
+    "followers": 8110
+   },
+   {
+    "date": "2026-12-11",
+    "followers": 8108
+   },
+   {
+    "date": "2026-12-12",
+    "followers": 8108
+   },
+   {
+    "date": "2026-12-13",
+    "followers": 8110
+   },
+   {
+    "date": "2026-12-14",
+    "followers": 8107
+   },
+   {
+    "date": "2026-12-15",
+    "followers": 8107
+   },
+   {
+    "date": "2026-12-16",
+    "followers": 8108
+   },
+   {
+    "date": "2026-12-17",
+    "followers": 8107
+   },
+   {
+    "date": "2026-12-18",
+    "followers": 8101
+   }
+  ],
+  "6a1c97b22b2567671a7ff845": [
+   {
+    "date": "2026-12-05",
+    "followers": 15412
+   },
+   {
+    "date": "2026-12-06",
+    "followers": 15410
+   },
+   {
+    "date": "2026-12-07",
+    "followers": 15411
+   },
+   {
+    "date": "2026-12-08",
+    "followers": 15408
+   },
+   {
+    "date": "2026-12-09",
+    "followers": 15410
+   },
+   {
+    "date": "2026-12-10",
+    "followers": 15414
+   },
+   {
+    "date": "2026-12-11",
+    "followers": 15410
+   },
+   {
+    "date": "2026-12-12",
+    "followers": 15408
+   },
+   {
+    "date": "2026-12-13",
+    "followers": 15412
+   },
+   {
+    "date": "2026-12-14",
+    "followers": 15409
+   },
+   {
+    "date": "2026-12-15",
+    "followers": 15407
+   },
+   {
+    "date": "2026-12-16",
+    "followers": 15404
+   },
+   {
+    "date": "2026-12-17",
+    "followers": 15397
+   },
+   {
+    "date": "2026-12-18",
+    "followers": 15387
+   }
+  ]
+ },
+ "dateRange": {
+  "from": "2026-12-05T00:00:00.000Z",
+  "to": "2026-12-18T23:59:59.999Z"
+ },
+ "granularity": "daily"
+}

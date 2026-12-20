@@ -1,34 +1,34 @@
-// Daily inspiration brief — study → imitate → tweak (AM edition, 7:00a ET)
-// Generated 2026-12-20 morning by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, ~7:05a ET pull — all 3 scanned profiles full incl. views). Founder stats = OFFICIAL_API (posts_all.csv 6:31a snapshot). Every median/ratio/count quoted was computed by script against THIS run’s pulls (am_look_1220.py, am_calc_1220.py; harness hermes-verify-inspire-1220am.py, 71 checks ALL OK). Cross-run deltas: Bedros 12-18 PM value and Kevin reel 12-19 6:10p value from the undelivered 12-19 PM run’s on-disk Zernio output. Note: the 12-19 AM/PM briefs never shipped (runs aborted before deploy) — this edition covers the gap.
+// Daily inspiration brief — study → imitate → tweak (PM edition, 6:00p ET)
+// Generated 2026-12-20 evening by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, ~6:05p ET pull — both scanned profiles full incl. views). Founder stats = OFFICIAL_API (Zernio REST evening pull, posts_all.csv 6:31a snapshot overlaid with fresh per-post values). Every median/ratio/count quoted was computed by script against THIS run’s pulls (pm_look_1220.py, pm_calc_1220.py, pm_tr_1220.py; harness hermes-verify-inspire-1220pm.py, ALL checks OK). Cross-run deltas: Kevin 12-19 recap reel 539v (12-19 evening pull, undelivered run’s on-disk output) → 2,009v (12-20 AM) → 2,115v (this run); Rowan 12-18 reel 47,020v (12-19 AM on-disk pull) → 61,048v (this run) — directions confirmed by script.
 window.INSPIRE = {
-  date: '2026-12-20 (AM)',
+  date: '2026-12-20 (PM)',
   drey: {
     reel: {
-      url: 'https://www.instagram.com/reel/DhGMBB1Njhl/',
-      who: 'liamottley',
-      views: 23298,
-      comments: 95,
-      why: 'Liam 12-18, a 6m53s one-take titled “goodbye.” — 23,298 views, 1,026 likes, 95 comments at ~44h, flat since yesterday evening’s pull (plateaued at full height). His first reel in two weeks and his best on BOTH views and comments since Nov 1: 1.64x the other-11 views median (14,176) and 2.16x their comment median (44). Mechanic: the long-form vulnerable recap — the whole journey retold from the first question (“How can I use this technology to build my dream life?”) through the work to the close. No hook-teaching: one person, one story.'
+      url: 'https://www.instagram.com/reel/DhNwD3MRmpF/',
+      who: 'rowancheung',
+      views: 187776,
+      comments: 70,
+      why: 'Rowan’s newest reel (66s, transcript-verified): a robot that learned to mountain-bike over 46km of simulated trails — 187,776 views, 4,710 likes, 70 comments = 3.94x his Dec-window views median (47,628, n=8) and 70 comments already tops that window’s max (66). It first appeared after the 12-19 morning scan, so it is under ~34h old; the provider’s timestamp for the row is unreliable (reads ahead of current UTC), but its 2.5% like ratio vs 0.6% on his 2-day-old reel says it is still early in its run. Mechanic: ONE spectacle clip with a built-in question loop (“why teach a robot to mountain bike?”), then a single-number payoff (46km simulated, 30x/second terrain mapping, 12mph) and a search-and-rescue landing. Contrast profile — this is what raw spectacle distribution looks like.'
     },
-    tweak: 'THE TWEAK: your own year-end confession recap, one take, 60–90s. January first: the dumbest system you ran as an operator (name the hours it ate). The moment it broke. The system that replaced it, one real number on screen [verified result]. Plain close: “next year the business runs and I build.” Register = your 300-pounds confession reel (1,613v/9c, your best comment reel ever). Zero hashtags, no slogan.',
+    tweak: 'THE TWEAK: your version of Rowan’s skeleton — ONE thing you built this year on camera (screen, one take, no cuts), then the plain-analogy close: “This robot learned the trail in a simulator. Your business learns the same way: run the system somewhere it can’t hurt you, then let it loose on the real invoice/patient/lead.” Name the operator pain in the first 3 seconds. 45–60s. No hashtags, no slogan.',
     postIdeas: [
-      'TODAY (Sunday, 5th straight day without a feed post — last was 12-15, 214v/0c): the year-end confession recap reel above, phone, one take. Dec reels median 118 (n=17) with exactly 1 comment total across all 17; all-history statics median 364 (n=6) = 3.08x the reels median. Beat 118 and draw ≥1 comment.',
-      'If filming is out: ship the year-end STATIC — “what I stopped doing this year” line 1, the receipt number under it. Beat the statics median 364, draw ≥1 comment.'
+      'TOMORROW (Monday): your version of Rowan’s reel, 45–60s. Your Dec reels median is 118 (n=17, fresh-overlay) with exactly 1 comment across all 17. Beat 118 and draw ≥1 comment.',
+      'If no build is filmable: ship the static — “what I stopped doing this year” + one real number. All-history statics median 364 (n=6). Beat 364.'
     ]
   },
   kevin: {
     reel: {
-      url: 'https://www.instagram.com/reel/Dg_ezr4J8lS/',
-      who: 'davidmeltzer',
-      views: 29208,
-      comments: 22,
-      why: 'Meltzer 12-16, 26 seconds: “If my daughters or my son was hanging out with the wrong people, I would sell my house.” 29,208 views, 631 likes, 22 comments — #1 of his last 10 reels on BOTH views (7.1x his recent median 4,095) and comments (3.4x median 6.5). Mechanic: one extreme personal stake stated in the first 3 seconds, calm one-take delivery — the exact room/standards theme you own.'
+      url: 'https://www.instagram.com/reel/Dg5gthbh8NF/',
+      who: 'gerardadams',
+      views: 102396,
+      comments: 83,
+      why: 'Gerard 12-13 1:21p ET (Sunday), 102,396 views, 7,418 likes, 83 comments — all 11 of his December reels sit between 90.8k and 166.1k views, and this is the only reel in his 12-05→12-17 run with a real like count (the rest read likes=3, a provider quirk; views and comments stay live). His Dec comment median is 94 — comment-dense is his baseline. Mechanic: personal reflection told as a conversation, not a lecture — his newest (12-17, 90,805v/98c at ~78h) is the same register.'
     },
-    tweak: 'THE TWEAK: your own standards stake, one 30s take: “There’s a room I won’t sit in anymore — here’s what it cost me.” Calm coach register, your own family/room/faith detail, no list, one clear close. The lane is already proven: Saturday’s year-end recap reel read 2,009v = 3.76x the Dec reels median 535, and the Friday conviction static drew 7 comments — your best comment static of December.',
+    tweak: 'THE TWEAK: your version of Gerard’s Sunday reflection — ONE page of the year out loud: the hardest room you walked into in 2026, what it cost, and the one sentence you’d tell the man who was scared to walk in. Calm coach register, faith/family detail, no list. 30–45s. Morning’s Meltzer skeleton (extreme personal stake, 30s) is the backup.',
     postIdeas: [
-      'TODAY: the ROOM-STANDARDS reel in Meltzer’s skeleton — extreme personal stake in the first 3 seconds, 26–30s, one take. Beat the Dec reels median 535 (n=11) and draw ≥1 comment.',
-      'Tonight 5–8p: people-in-frame static — family 4,668v/1c = 3.34x and “harder living a lie” 3,691v/6c = 2.64x the Dec statics median 1,399 (n=16). Beat 1,399.'
+      'TOMORROW (Monday): the year-room reflection reel in Gerard’s register. Dec reels median 497 (n=13, fresh-overlay incl. today’s). Beat 497 and draw ≥1 comment.',
+      'Monday night 5–8p: people-in-frame static. Dec statics median 1,591 (n=16, fresh-overlay); Saturday’s out-west photo closed at 1,556v, just under it. Beat 1,591.'
     ]
   },
-  note: 'MORNING EDITION 12-20 (Sunday). DREY: 5th straight day without a feed post; the 11a auto slot has been dark since 12-15 (it ran daily 12-01→12-15). KEVIN: the year-end recap reel is compounding — 539v at yesterday evening’s pull → 2,009v/1c this morning = 3.7x (his #3 Dec reel); out-west photo Saturday 8:39a at 1,256v; Friday 8:50p conviction static closed at 1,398v/7c (best comment static of Dec). SCAN (PUBLIC_PROXY ~7:05a): Liam’s “goodbye.” held flat at 23,298v/95c since yesterday evening’s pull — the 12-18 PM “young, verdict at morning” call is in, and it won. Bedros’ confession arc compounded 315,856 → 520,174v (+64.7%, 147c). Meltzer’s 12-16 room-standards reel is his #1 of the last 10. The 12-19 briefs never delivered (runs aborted before deploy) — this edition covers the gap. Founder stats OFFICIAL_API. All posts pending human approval.'
+  note: 'EVENING EDITION 12-20 (Sunday). DREY: 5th straight day without a feed post (last 12-15, 214v/0c) — three stories today only; the morning’s confession-recap ask didn’t ship. KEVIN: shipped an 11:01a reading confession reel (DhLSIfqxzSg) — 105v at ~7h, provisional MISS vs the Dec reels median 497 (n=13); daily-metrics agrees (1,861 views across today’s 5 posts), so this is NOT a Zernio lag signature — verdict at the morning refresh. His 12-19 year-recap reel compounded 539v (12-19 evening pull) → 2,009v (this morning) → 2,115v/1c now — his #3 Dec reel, still rising. SCAN (PUBLIC_PROXY ~6:05p): Rowan posted since the 12-19 morning scan — robot mountain-biker at 187,776v (3.94x his Dec-window median 47,628, n=8); his 12-18 reel sits at 61,048v vs 47,020v on the 12-19 morning pull (+30%). Gerard: no new post today (newest 12-17, 90,805v/98c at ~78h). Founder stats OFFICIAL_API. All posts pending human approval.'
 };

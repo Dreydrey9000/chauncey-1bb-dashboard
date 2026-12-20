@@ -1,34 +1,34 @@
-// Daily inspiration brief — study → imitate → tweak (PM edition, 6:00p ET)
-// Generated 2026-12-18 evening by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, ~6:10p ET pull — all 4 profiles full incl. views; Bedros returned data this run after two failed AM pulls). Founder stats = OFFICIAL_API (Zernio REST evening pull + posts_all.csv 6:31a snapshot). Every median/ratio/count quoted was computed by script against THIS run’s pulls (pm_look_1218.py, pm_pull_1218.py, pm_quote_1218.py; harness hermes-verify-inspire-1218pm.py).
+// Daily inspiration brief — study → imitate → tweak (AM edition, 7:00a ET)
+// Generated 2026-12-20 morning by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, ~7:05a ET pull — all 3 scanned profiles full incl. views). Founder stats = OFFICIAL_API (posts_all.csv 6:31a snapshot). Every median/ratio/count quoted was computed by script against THIS run’s pulls (am_look_1220.py, am_calc_1220.py; harness hermes-verify-inspire-1220am.py, 71 checks ALL OK). Note: the 12-19 AM/PM briefs never shipped (run aborted mid-scan) — this edition covers the gap.
 window.INSPIRE = {
-  date: '2026-12-18 (PM)',
+  date: '2026-12-20 (AM)',
   drey: {
     reel: {
-      url: 'https://www.instagram.com/reel/DhD-1J3yFVH/',
-      who: 'bedroskeuilian',
-      views: 315856,
-      comments: 104,
-      why: 'Bedros 12-17, a 178-second dark confession arc: teen carjackings → home robbery → police helicopter chase → the moment a witness could not recognize him → "karma is a real thing" → the payoff frame: karmic debt vs. a goodwill bank account. 315,856 views, 2,946 likes, 104 comments at ~22h = his comment median (97) already beaten; #7 of his last 12 by views. Mechanic: the story DOES the teaching, the frame lands only because the escalation was real.'
+      url: 'https://www.instagram.com/reel/DhGMBB1Njhl/',
+      who: 'liamottley',
+      views: 23298,
+      comments: 95,
+      why: 'Liam 12-18, a 6m53s one-take titled “goodbye.” — 23,298 views, 1,026 likes, 95 comments at ~44h. His first reel in two weeks and his best on BOTH views and comments since Nov 1: 1.64x the other-11 views median (14,176) and 2.16x their comment median (44). Mechanic: the long-form vulnerable recap — the whole journey retold from the first question (“How can I use this technology to build my dream life?”) through the work to the close. No hook-teaching: one person, one story.'
     },
-    tweak: 'THE TWEAK: keep the arc, swap the crime for a business confession. Open on the dumbest system you ever ran as an operator (the spreadsheet, the 3a manual follow-ups — name the actual hours it ate), escalate to the near-miss (the customer it lost), land YOUR plain-English frame where his "karmic debt" sat — "you were not busy, you were the bottleneck" — then the turn: what the system looks like now, one real number on screen. Same register as your 300-pounds reel (your best comment reel ever, 1,613v/9c) — confession arcs are the one format that has ever drawn comments for you. Zero hashtags, no slogan.',
+    tweak: 'THE TWEAK: your own year-end confession recap, one take, 60–90s. January first: the dumbest system you ran as an operator (name the hours it ate). The moment it broke. The system that replaced it, one real number on screen [verified result]. Plain close: “next year the business runs and I build.” Register = your 300-pounds confession reel (1,613v/9c, your best comment reel ever). Zero hashtags, no slogan.',
     postIdeas: [
-      'TOMORROW (Saturday) 11a — first feed post in 4 days: the confession-arc reel above, ~90s, phone, one take. Dec reels median 119.5 (n=16) with exactly 1 comment total; 4 straight feed posts at 0c since 12-11, all teaching/abstract. Bedros’ confession drew 104 comments in 22h — the arc, not the tool list, is the comment mechanic. Beat 119.5 and draw ≥1 comment.',
-      'If filming is out: ship it as a STATIC — confession in line 1, the receipt (the number the old way cost you) under it. All-history statics median 364 (n=6); the 11-16 static was your last feed comment before this week. Beat 364, draw ≥1 comment.'
+      'TODAY (Sunday, 5th straight day without a feed post — last was 12-15, 214v/0c): the year-end confession recap reel above, phone, one take. Dec reels median 118 (n=17) with exactly 1 comment total across all 17; all-history statics median 364 (n=6) = 3.08x the reels median. Beat 118 and draw ≥1 comment.',
+      'If filming is out: ship the year-end STATIC — “what I stopped doing this year” line 1, the receipt number under it. Beat the statics median 364, draw ≥1 comment.'
     ]
   },
   kevin: {
     reel: {
-      url: 'https://www.instagram.com/reel/DhDp5dtBG0-/',
-      who: 'gerardadams',
-      views: 85463,
-      comments: 93,
-      why: 'Gerard 12-17, the 5-second brother clip held overnight: 85,463 views, 93 comments at ~24h, matching his 12-reel comment median. The AM pick matured exactly as predicted — the caption carries the whole mechanic ("Send this to a brother… the battles you don’t tell anyone about"), the send-to ask does the distribution, production cost near zero.'
+      url: 'https://www.instagram.com/reel/Dg_ezr4J8lS/',
+      who: 'davidmeltzer',
+      views: 29208,
+      comments: 22,
+      why: 'Meltzer 12-16, 26 seconds: “If my daughters or my son was hanging out with the wrong people, I would sell my house.” 29,208 views, 631 likes, 22 comments — #1 of his last 10 reels on BOTH views (7.1x his recent median 4,095) and comments (3.4x median 6.5). Mechanic: one extreme personal stake stated in the first 3 seconds, calm one-take delivery — the exact room/standards theme you own.'
     },
-    tweak: 'THE TWEAK (unchanged, still unshipped): one real 5–6 second moment of your own people — family, the room, church, a handshake — with the caption doing the work: "Send this to a brother who’s carrying something he won’t name. Comment ROOM and I’ll send you the five questions I ask before a hard season." Your 12-11 brotherhood confession is still your best comment reel (2,267v/8c = 4.86x the Dec reels median); your midnight 6s clip died at 111v/0c purely because the caption was empty — the vessel held 36% completion, above your 21% median.',
+    tweak: 'THE TWEAK: your own standards stake, one 30s take: “There’s a room I won’t sit in anymore — here’s what it cost me.” Calm coach register, your own family/room/faith detail, no list, one clear close. The lane is already proven: last night’s year-end recap reel read 2,009v = 3.76x the Dec reels median 535, and the conviction static drew 7 comments — your best comment static of December.',
     postIdeas: [
-      'TOMORROW 10a–12p — CAPTION-FIRST MICRO-CLIP, third brief running unshipped: real 5–6s moment of your people, brotherhood line + comment-ROOM gate in the caption. Dec comments split: 14 on reels, 18 on statics, and both reel comment-getters are people-story confession posts (8c, 6c) — every abstract monologue since 12-02 drew 0. Beat the Dec reels median 466 (n=11) and draw ≥1 comment.',
-      'Static default if unfilmable — people-in-frame, not quote cards: family at 4,407v/1c = 3.00x and "harder living a lie" at 3,334v/5c = 2.27x the Dec statics median 1,468.5 (n=14), still compounding; last night’s Power-vs-Force quote static read 804v/1c at 23h = 0.55x (MISS, young, verdict at 48h). Beat 1,468.5.'
+      'TODAY: the ROOM-STANDARDS reel in Meltzer’s skeleton — extreme personal stake in the first 3 seconds, 26–30s, one take. Beat the Dec reels median 535 (n=11) and draw ≥1 comment.',
+      'Tonight 5–8p: people-in-frame static — family 4,668v/1c = 3.34x and “harder living a lie” 3,691v/6c = 2.64x the Dec statics median 1,399 (n=16). Beat 1,399.'
     ]
   },
-  note: 'EVENING EDITION 12-18. DREY: no feed post today (3rd straight day — last feed post 12-15 11a, reel #17 at 214v/0c; only a 2:36p ET story, 34v). KEVIN: nothing today either; Power-vs-Force static 804v/1c at 23h (young). SCAN (PUBLIC_PROXY, ~6:10p): NEW — Liam posted "goodbye." at 11:34a ET, his first reel in ~15 days: 808 likes + 80 comments in ~7h, views field 0 (young, verdict at the morning refresh). Bedros returned full data after the AM exclusions — his 12-17 confession arc is the Drey pick. Rowan’s comment-gate reel flat since morning (21,101v/45c, no overnight add). Founder stats OFFICIAL_API. All posts pending human approval.'
+  note: 'MORNING EDITION 12-20 (Sunday). DREY: 5th straight day without a feed post; the 11a auto slot has been dark since 12-15 (it ran daily 12-01→12-15). KEVIN: 3 posts yesterday — year-end identity recap reel 2,009v/1c at ~16h (his #3 Dec reel), conviction static 1,398v/7c (best comment static of Dec), out-west photo 1,256v. SCAN (PUBLIC_PROXY ~7:05a): Liam’s “goodbye.” matured overnight to 23,298v/95c — the 12-18 PM “young, verdict at morning” call is now in. Bedros’ confession arc compounded 315,856 → 520,174v (+65%, 147c). Meltzer’s 12-16 room-standards reel is his #1 of the last 10. The 12-19 briefs never delivered (pipeline aborted) — this edition covers the gap. Founder stats OFFICIAL_API. All posts pending human approval.'
 };

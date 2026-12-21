@@ -1,0 +1,1015 @@
+{
+ "drey_dec_rows": [
+  {
+   "date": "2026-12-01",
+   "ts": "2026-12-01 00:01:23+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 91.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgYpLYeihyv/"
+  },
+  {
+   "date": "2026-12-01",
+   "ts": "2026-12-01 16:01:05+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 85.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgaXA_vgKIS/"
+  },
+  {
+   "date": "2026-12-01",
+   "ts": "2026-12-01 17:06:35+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 136.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgaeEWep4l4/"
+  },
+  {
+   "date": "2026-12-02",
+   "ts": "2026-12-02 16:00:35+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 117.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dgc7v5pMprI/"
+  },
+  {
+   "date": "2026-12-03",
+   "ts": "2026-12-03 16:01:25+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 102.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgfgpRPJVQn/"
+  },
+  {
+   "date": "2026-12-04",
+   "ts": "2026-12-04 16:00:34+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 121.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgiFVpBqmkF/"
+  },
+  {
+   "date": "2026-12-05",
+   "ts": "2026-12-05 16:00:36+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 260.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgkqIeYs0pY/"
+  },
+  {
+   "date": "2026-12-06",
+   "ts": "2026-12-06 16:00:37+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 224.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgnO7RLhYZR/"
+  },
+  {
+   "date": "2026-12-07",
+   "ts": "2026-12-07 16:01:21+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 109.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dgpzz1fK8zK/"
+  },
+  {
+   "date": "2026-12-08",
+   "ts": "2026-12-08 16:00:35+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 115.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgsYg7AguaK/"
+  },
+  {
+   "date": "2026-12-09",
+   "ts": "2026-12-09 16:00:33+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 132.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dgu9UGgh1c_/"
+  },
+  {
+   "date": "2026-12-10",
+   "ts": "2026-12-10 16:00:37+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 114.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgxiG_Ohzt3/"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 16:00:37+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 118.0,
+   "likes": 0.0,
+   "comments": 1.0,
+   "url": "https://www.instagram.com/reel/Dg0G57tvDdm/"
+  },
+  {
+   "date": "2026-12-12",
+   "ts": "2026-12-12 16:00:31+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 114.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dg2rsv-hx8u/"
+  },
+  {
+   "date": "2026-12-13",
+   "ts": "2026-12-13 16:00:45+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 145.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dg5QhAOsXBc/"
+  },
+  {
+   "date": "2026-12-14",
+   "ts": "2026-12-14 16:00:32+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 133.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dg71SWLuDqd/"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 16:01:58+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 218.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dg-aMwGitMF/"
+  }
+ ],
+ "drey_dec_n": 17,
+ "drey_dec_reels_n": 17,
+ "drey_dec_reels_median": 118.0,
+ "drey_dec_comments_total": 1.0,
+ "drey_last_feed": {
+  "date": "2026-12-15",
+  "ts": "2026-12-15 16:01:58+00:00",
+  "is_reel": "True",
+  "theme": "ai_systems",
+  "views": 218.0,
+  "likes": 0.0,
+  "comments": 0.0,
+  "url": "https://www.instagram.com/reel/Dg-aMwGitMF/"
+ },
+ "drey_feed_by_date": {
+  "2026-12-06": 1,
+  "2026-12-07": 1,
+  "2026-12-08": 1,
+  "2026-12-09": 1,
+  "2026-12-10": 1,
+  "2026-12-11": 1,
+  "2026-12-12": 1,
+  "2026-12-13": 1,
+  "2026-12-14": 1,
+  "2026-12-15": 1
+ },
+ "drey_stories_by_date": {
+  "2026-12-17": 3,
+  "2026-12-18": 4,
+  "2026-12-20": 3,
+  "2026-12-21": 1
+ },
+ "drey_statics_all_n": 6,
+ "drey_statics_all_median": 364.0,
+ "drey_top_comment_reels_all": [
+  {
+   "date": "2026-10-20",
+   "ts": "2026-10-20 22:04:29+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 1613.0,
+   "likes": 64.0,
+   "comments": 9.0,
+   "url": "https://www.instagram.com/reel/Deu3NleHc16/"
+  },
+  {
+   "date": "2026-10-24",
+   "ts": "2026-10-24 16:02:24+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 1997.0,
+   "likes": 31.0,
+   "comments": 6.0,
+   "url": "https://www.instagram.com/reel/De4g9JQE-n1/"
+  },
+  {
+   "date": "2026-11-12",
+   "ts": "2026-11-12 17:06:21+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 1703.0,
+   "likes": 19.0,
+   "comments": 3.0,
+   "url": "https://www.instagram.com/reel/DfpjSHOD02u/"
+  },
+  {
+   "date": "2026-11-03",
+   "ts": "2026-11-03 00:00:48+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 1961.0,
+   "likes": 22.0,
+   "comments": 2.0,
+   "url": "https://www.instagram.com/reel/DfQi1OCm9fM/"
+  },
+  {
+   "date": "2026-11-04",
+   "ts": "2026-11-04 04:31:26+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 288.0,
+   "likes": 4.0,
+   "comments": 1.0,
+   "url": "https://www.instagram.com/reel/DfTmnYPCvl7/"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 16:00:37+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 118.0,
+   "likes": 0.0,
+   "comments": 1.0,
+   "url": "https://www.instagram.com/reel/Dg0G57tvDdm/"
+  },
+  {
+   "date": "2026-10-15",
+   "ts": "2026-10-15 01:29:30+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 0.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Defx53ppwdU/"
+  },
+  {
+   "date": "2026-10-17",
+   "ts": "2026-10-17 16:05:43+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 302.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DemfxbTAaim/"
+  }
+ ],
+ "drey_zero_comment_streak_n": 4,
+ "drey_zero_comment_streak_rows": [
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 16:01:58+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 218.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dg-aMwGitMF/"
+  },
+  {
+   "date": "2026-12-14",
+   "ts": "2026-12-14 16:00:32+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 133.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dg71SWLuDqd/"
+  },
+  {
+   "date": "2026-12-13",
+   "ts": "2026-12-13 16:00:45+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 145.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dg5QhAOsXBc/"
+  },
+  {
+   "date": "2026-12-12",
+   "ts": "2026-12-12 16:00:31+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 114.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dg2rsv-hx8u/"
+  }
+ ],
+ "kevin_dec_rows": [
+  {
+   "date": "2026-12-01",
+   "ts": "2026-12-01 20:11:32+00:00",
+   "is_reel": "True",
+   "theme": "room",
+   "views": 535.0,
+   "likes": 15.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgazrJIPs55/"
+  },
+  {
+   "date": "2026-12-02",
+   "ts": "2026-12-02 18:29:51+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 930.0,
+   "likes": 19.0,
+   "comments": 6.0,
+   "url": "https://www.instagram.com/reel/DgdM1PYgOji/"
+  },
+  {
+   "date": "2026-12-02",
+   "ts": "2026-12-02 23:40:24+00:00",
+   "is_reel": "False",
+   "theme": "discipline",
+   "views": 1402.0,
+   "likes": 8.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/p/DgdwZpWCEIv/"
+  },
+  {
+   "date": "2026-12-02",
+   "ts": "2026-12-02 23:50:35+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 54.0,
+   "likes": 1.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dgdximts4RR/"
+  },
+  {
+   "date": "2026-12-03",
+   "ts": "2026-12-03 15:58:10+00:00",
+   "is_reel": "True",
+   "theme": "confession",
+   "views": 413.0,
+   "likes": 9.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgfgRsuQmZn/"
+  },
+  {
+   "date": "2026-12-03",
+   "ts": "2026-12-03 23:04:27+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 2977.0,
+   "likes": 48.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/p/DggQ_sDir79/"
+  },
+  {
+   "date": "2026-12-04",
+   "ts": "2026-12-04 20:29:52+00:00",
+   "is_reel": "False",
+   "theme": "discipline",
+   "views": 3073.0,
+   "likes": 49.0,
+   "comments": 2.0,
+   "url": "https://www.instagram.com/p/Dgij3ZiPLRL/"
+  },
+  {
+   "date": "2026-12-05",
+   "ts": "2026-12-05 19:43:32+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 3712.0,
+   "likes": 123.0,
+   "comments": 5.0,
+   "url": "https://www.instagram.com/p/DglDs0bmFog/"
+  },
+  {
+   "date": "2026-12-06",
+   "ts": "2026-12-06 23:07:07+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 2375.0,
+   "likes": 87.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/p/Dgn_nL6Pkb7/"
+  },
+  {
+   "date": "2026-12-08",
+   "ts": "2026-12-08 00:32:45+00:00",
+   "is_reel": "False",
+   "theme": "ai_systems",
+   "views": 1361.0,
+   "likes": 15.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/p/DgquXliF-j2/"
+  },
+  {
+   "date": "2026-12-09",
+   "ts": "2026-12-09 23:00:30+00:00",
+   "is_reel": "False",
+   "theme": "discipline",
+   "views": 1272.0,
+   "likes": 58.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/p/DgvtZqZgI_h/"
+  },
+  {
+   "date": "2026-12-10",
+   "ts": "2026-12-10 04:37:34+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 750.0,
+   "likes": 35.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgwT8kNsvFm/"
+  },
+  {
+   "date": "2026-12-10",
+   "ts": "2026-12-10 16:00:24+00:00",
+   "is_reel": "True",
+   "theme": "identity",
+   "views": 2904.0,
+   "likes": 27.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgxiGzfKQID/"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 19:22:34+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 2312.0,
+   "likes": 82.0,
+   "comments": 8.0,
+   "url": "https://www.instagram.com/reel/Dg0d_xwM3qL/"
+  },
+  {
+   "date": "2026-12-12",
+   "ts": "2026-12-12 16:00:38+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 195.0,
+   "likes": 2.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dg2rtU6xwrh/"
+  },
+  {
+   "date": "2026-12-12",
+   "ts": "2026-12-12 17:07:28+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 1272.0,
+   "likes": 7.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/p/Dg2y3ZLjEF8/"
+  },
+  {
+   "date": "2026-12-13",
+   "ts": "2026-12-13 22:25:01+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 507.0,
+   "likes": 11.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dg58e26Tfss/"
+  },
+  {
+   "date": "2026-12-14",
+   "ts": "2026-12-14 16:30:33+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 22.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/Dg74ugYh1wu/"
+  },
+  {
+   "date": "2026-12-14",
+   "ts": "2026-12-14 21:30:51+00:00",
+   "is_reel": "False",
+   "theme": "identity",
+   "views": 1733.0,
+   "likes": 38.0,
+   "comments": 2.0,
+   "url": "https://www.instagram.com/p/Dg8bHm8SS7X/"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 21:19:47+00:00",
+   "is_reel": "False",
+   "theme": "room",
+   "views": 1358.0,
+   "likes": 44.0,
+   "comments": 3.0,
+   "url": "https://www.instagram.com/p/Dg--qcNmLuB/"
+  },
+  {
+   "date": "2026-12-16",
+   "ts": "2026-12-16 14:01:21+00:00",
+   "is_reel": "False",
+   "theme": "ai_systems",
+   "views": 1045.0,
+   "likes": 8.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/p/DhAxQowihIR/"
+  },
+  {
+   "date": "2026-12-16",
+   "ts": "2026-12-16 17:08:43+00:00",
+   "is_reel": "False",
+   "theme": "identity",
+   "views": 4826.0,
+   "likes": 100.0,
+   "comments": 1.0,
+   "url": "https://www.instagram.com/p/DhBGZCdxoX-/"
+  },
+  {
+   "date": "2026-12-16",
+   "ts": "2026-12-16 21:00:04+00:00",
+   "is_reel": "False",
+   "theme": "discipline",
+   "views": 3885.0,
+   "likes": 72.0,
+   "comments": 6.0,
+   "url": "https://www.instagram.com/p/DhBY7JJSkPu/"
+  },
+  {
+   "date": "2026-12-18",
+   "ts": "2026-12-18 00:08:35+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 1152.0,
+   "likes": 22.0,
+   "comments": 2.0,
+   "url": "https://www.instagram.com/p/DhEbGXsy4V4/"
+  },
+  {
+   "date": "2026-12-19",
+   "ts": "2026-12-19 01:50:36+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 1742.0,
+   "likes": 26.0,
+   "comments": 7.0,
+   "url": "https://www.instagram.com/p/DhHMCq1mP5D/"
+  },
+  {
+   "date": "2026-12-19",
+   "ts": "2026-12-19 13:39:27+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 1984.0,
+   "likes": 91.0,
+   "comments": 2.0,
+   "url": "https://www.instagram.com/p/DhIdKVjmwL6/"
+  },
+  {
+   "date": "2026-12-19",
+   "ts": "2026-12-19 19:35:53+00:00",
+   "is_reel": "True",
+   "theme": "identity",
+   "views": 2148.0,
+   "likes": 41.0,
+   "comments": 1.0,
+   "url": "https://www.instagram.com/reel/DhJFpqjya-L/"
+  },
+  {
+   "date": "2026-12-20",
+   "ts": "2026-12-20 16:01:10+00:00",
+   "is_reel": "True",
+   "theme": "podcast",
+   "views": 118.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DhLSIfqxzSg/"
+  },
+  {
+   "date": "2026-12-20",
+   "ts": "2026-12-20 23:11:16+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 532.0,
+   "likes": 8.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/p/DhMDYwiyuzu/"
+  }
+ ],
+ "kevin_dec_n": 29,
+ "kevin_dec_reels_n": 12,
+ "kevin_dec_reels_median": 521.0,
+ "kevin_dec_statics_n": 17,
+ "kevin_dec_statics_median": 1733.0,
+ "kevin_dec_comments_total": 45.0,
+ "kevin_dec_top_reels": [
+  {
+   "date": "2026-12-10",
+   "ts": "2026-12-10 16:00:24+00:00",
+   "is_reel": "True",
+   "theme": "identity",
+   "views": 2904.0,
+   "likes": 27.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgxiGzfKQID/"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 19:22:34+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 2312.0,
+   "likes": 82.0,
+   "comments": 8.0,
+   "url": "https://www.instagram.com/reel/Dg0d_xwM3qL/"
+  },
+  {
+   "date": "2026-12-19",
+   "ts": "2026-12-19 19:35:53+00:00",
+   "is_reel": "True",
+   "theme": "identity",
+   "views": 2148.0,
+   "likes": 41.0,
+   "comments": 1.0,
+   "url": "https://www.instagram.com/reel/DhJFpqjya-L/"
+  },
+  {
+   "date": "2026-12-02",
+   "ts": "2026-12-02 18:29:51+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 930.0,
+   "likes": 19.0,
+   "comments": 6.0,
+   "url": "https://www.instagram.com/reel/DgdM1PYgOji/"
+  },
+  {
+   "date": "2026-12-10",
+   "ts": "2026-12-10 04:37:34+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 750.0,
+   "likes": 35.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgwT8kNsvFm/"
+  },
+  {
+   "date": "2026-12-01",
+   "ts": "2026-12-01 20:11:32+00:00",
+   "is_reel": "True",
+   "theme": "room",
+   "views": 535.0,
+   "likes": 15.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DgazrJIPs55/"
+  }
+ ],
+ "kevin_dec_top_statics": [
+  {
+   "date": "2026-12-16",
+   "ts": "2026-12-16 17:08:43+00:00",
+   "is_reel": "False",
+   "theme": "identity",
+   "views": 4826.0,
+   "likes": 100.0,
+   "comments": 1.0,
+   "url": "https://www.instagram.com/p/DhBGZCdxoX-/"
+  },
+  {
+   "date": "2026-12-16",
+   "ts": "2026-12-16 21:00:04+00:00",
+   "is_reel": "False",
+   "theme": "discipline",
+   "views": 3885.0,
+   "likes": 72.0,
+   "comments": 6.0,
+   "url": "https://www.instagram.com/p/DhBY7JJSkPu/"
+  },
+  {
+   "date": "2026-12-05",
+   "ts": "2026-12-05 19:43:32+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 3712.0,
+   "likes": 123.0,
+   "comments": 5.0,
+   "url": "https://www.instagram.com/p/DglDs0bmFog/"
+  },
+  {
+   "date": "2026-12-04",
+   "ts": "2026-12-04 20:29:52+00:00",
+   "is_reel": "False",
+   "theme": "discipline",
+   "views": 3073.0,
+   "likes": 49.0,
+   "comments": 2.0,
+   "url": "https://www.instagram.com/p/Dgij3ZiPLRL/"
+  },
+  {
+   "date": "2026-12-03",
+   "ts": "2026-12-03 23:04:27+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 2977.0,
+   "likes": 48.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/p/DggQ_sDir79/"
+  },
+  {
+   "date": "2026-12-06",
+   "ts": "2026-12-06 23:07:07+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 2375.0,
+   "likes": 87.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/p/Dgn_nL6Pkb7/"
+  }
+ ],
+ "kevin_dec_comment_getters": [
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 19:22:34+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 2312.0,
+   "likes": 82.0,
+   "comments": 8.0,
+   "url": "https://www.instagram.com/reel/Dg0d_xwM3qL/"
+  },
+  {
+   "date": "2026-12-19",
+   "ts": "2026-12-19 01:50:36+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 1742.0,
+   "likes": 26.0,
+   "comments": 7.0,
+   "url": "https://www.instagram.com/p/DhHMCq1mP5D/"
+  },
+  {
+   "date": "2026-12-02",
+   "ts": "2026-12-02 18:29:51+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 930.0,
+   "likes": 19.0,
+   "comments": 6.0,
+   "url": "https://www.instagram.com/reel/DgdM1PYgOji/"
+  },
+  {
+   "date": "2026-12-16",
+   "ts": "2026-12-16 21:00:04+00:00",
+   "is_reel": "False",
+   "theme": "discipline",
+   "views": 3885.0,
+   "likes": 72.0,
+   "comments": 6.0,
+   "url": "https://www.instagram.com/p/DhBY7JJSkPu/"
+  },
+  {
+   "date": "2026-12-05",
+   "ts": "2026-12-05 19:43:32+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 3712.0,
+   "likes": 123.0,
+   "comments": 5.0,
+   "url": "https://www.instagram.com/p/DglDs0bmFog/"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 21:19:47+00:00",
+   "is_reel": "False",
+   "theme": "room",
+   "views": 1358.0,
+   "likes": 44.0,
+   "comments": 3.0,
+   "url": "https://www.instagram.com/p/Dg--qcNmLuB/"
+  },
+  {
+   "date": "2026-12-04",
+   "ts": "2026-12-04 20:29:52+00:00",
+   "is_reel": "False",
+   "theme": "discipline",
+   "views": 3073.0,
+   "likes": 49.0,
+   "comments": 2.0,
+   "url": "https://www.instagram.com/p/Dgij3ZiPLRL/"
+  },
+  {
+   "date": "2026-12-14",
+   "ts": "2026-12-14 21:30:51+00:00",
+   "is_reel": "False",
+   "theme": "identity",
+   "views": 1733.0,
+   "likes": 38.0,
+   "comments": 2.0,
+   "url": "https://www.instagram.com/p/Dg8bHm8SS7X/"
+  },
+  {
+   "date": "2026-12-18",
+   "ts": "2026-12-18 00:08:35+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 1152.0,
+   "likes": 22.0,
+   "comments": 2.0,
+   "url": "https://www.instagram.com/p/DhEbGXsy4V4/"
+  },
+  {
+   "date": "2026-12-19",
+   "ts": "2026-12-19 13:39:27+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 1984.0,
+   "likes": 91.0,
+   "comments": 2.0,
+   "url": "https://www.instagram.com/p/DhIdKVjmwL6/"
+  },
+  {
+   "date": "2026-12-16",
+   "ts": "2026-12-16 17:08:43+00:00",
+   "is_reel": "False",
+   "theme": "identity",
+   "views": 4826.0,
+   "likes": 100.0,
+   "comments": 1.0,
+   "url": "https://www.instagram.com/p/DhBGZCdxoX-/"
+  },
+  {
+   "date": "2026-12-19",
+   "ts": "2026-12-19 19:35:53+00:00",
+   "is_reel": "True",
+   "theme": "identity",
+   "views": 2148.0,
+   "likes": 41.0,
+   "comments": 1.0,
+   "url": "https://www.instagram.com/reel/DhJFpqjya-L/"
+  }
+ ],
+ "kevin_1219_rows": [
+  {
+   "date": "2026-12-19",
+   "ts": "2026-12-19 01:50:36+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 1742.0,
+   "likes": 26.0,
+   "comments": 7.0,
+   "url": "https://www.instagram.com/p/DhHMCq1mP5D/"
+  },
+  {
+   "date": "2026-12-19",
+   "ts": "2026-12-19 13:39:27+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 1984.0,
+   "likes": 91.0,
+   "comments": 2.0,
+   "url": "https://www.instagram.com/p/DhIdKVjmwL6/"
+  },
+  {
+   "date": "2026-12-19",
+   "ts": "2026-12-19 19:35:53+00:00",
+   "is_reel": "True",
+   "theme": "identity",
+   "views": 2148.0,
+   "likes": 41.0,
+   "comments": 1.0,
+   "url": "https://www.instagram.com/reel/DhJFpqjya-L/"
+  }
+ ],
+ "kevin_1220_rows": [
+  {
+   "date": "2026-12-20",
+   "ts": "2026-12-20 16:01:10+00:00",
+   "is_reel": "True",
+   "theme": "podcast",
+   "views": 118.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/reel/DhLSIfqxzSg/"
+  },
+  {
+   "date": "2026-12-20",
+   "ts": "2026-12-20 23:11:16+00:00",
+   "is_reel": "False",
+   "theme": "other",
+   "views": 532.0,
+   "likes": 8.0,
+   "comments": 0.0,
+   "url": "https://www.instagram.com/p/DhMDYwiyuzu/"
+  }
+ ],
+ "kevin_1221_rows": [],
+ "kevin_1220_reel_full": {
+  "date": "2026-12-20",
+  "ts": "2026-12-20 16:01:10+00:00",
+  "is_reel": "True",
+  "theme": "podcast",
+  "views": 118.0,
+  "likes": 0.0,
+  "comments": 0.0,
+  "url": "https://www.instagram.com/reel/DhLSIfqxzSg/",
+  "shares": 0.0,
+  "saves": 0.0,
+  "watch_ms": 2206.0,
+  "skip": 78.5,
+  "dur_s": 6.0
+ },
+ "kevin_stories_by_date": {
+  "2026-12-13": 1,
+  "2026-12-17": 1,
+  "2026-12-19": 1,
+  "2026-12-20": 4
+ },
+ "kevin_top_comment_reels_all": [
+  {
+   "date": "2026-11-04",
+   "ts": "2026-11-04 20:59:22+00:00",
+   "is_reel": "True",
+   "theme": "room",
+   "views": 4842.0,
+   "likes": 145.0,
+   "comments": 53.0,
+   "url": "https://www.instagram.com/reel/DfVXpaPDdIS/"
+  },
+  {
+   "date": "2026-10-06",
+   "ts": "2026-10-06 12:59:34+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 4433.0,
+   "likes": 316.0,
+   "comments": 18.0,
+   "url": "https://www.instagram.com/reel/DeJ1uW2naNh/"
+  },
+  {
+   "date": "2026-10-08",
+   "ts": "2026-10-08 18:56:51+00:00",
+   "is_reel": "True",
+   "theme": "discipline",
+   "views": 3271.0,
+   "likes": 151.0,
+   "comments": 9.0,
+   "url": "https://www.instagram.com/reel/DePoM2Rj_BC/"
+  },
+  {
+   "date": "2026-11-24",
+   "ts": "2026-11-24 15:50:43+00:00",
+   "is_reel": "True",
+   "theme": "room",
+   "views": 8170.0,
+   "likes": 114.0,
+   "comments": 9.0,
+   "url": "https://www.instagram.com/reel/DgIUQyCjMAT/"
+  },
+  {
+   "date": "2026-09-24",
+   "ts": "2026-09-24 17:41:17+00:00",
+   "is_reel": "True",
+   "theme": "ai_systems",
+   "views": 756.0,
+   "likes": 18.0,
+   "comments": 8.0,
+   "url": "https://www.instagram.com/reel/DdrccUcFKRP/"
+  },
+  {
+   "date": "2026-11-23",
+   "ts": "2026-11-23 22:48:07+00:00",
+   "is_reel": "True",
+   "theme": "other",
+   "views": 7393.0,
+   "likes": 94.0,
+   "comments": 8.0,
+   "url": "https://www.instagram.com/reel/DgGfPVaEnw2/"
+  }
+ ]
+}

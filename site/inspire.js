@@ -1,34 +1,34 @@
-// Daily inspiration brief — study → imitate → tweak (AM edition, 7:00a ET)
-// Generated 2026-12-21 morning by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, ~7:06a ET pull — all 3 scanned profiles full incl. views; transcripts ~7:08a). Founder stats = OFFICIAL_API (posts_all.csv 6:52a snapshot). Every median/ratio/count quoted was computed by script against THIS run’s pulls (am_look_1221.py, am_calc_1221.py, am_tr_1221.py, am_quote_1221.py, am_ctx_1221.py, am_snapdiff_1221.py; harness hermes-verify-inspire-1221am.py, ALL checks OK).
+// Daily inspiration brief — study → imitate → tweak (PM edition, 6:00p ET)
+// Generated 2026-12-21 evening by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API, ~6:05p ET pull — all 3 scanned profiles full incl. views; transcripts ~6:07p). Founder stats = OFFICIAL_API (Zernio REST evening pull 6:06p ET, posts_all.csv 6:52a snapshot overlaid with fresh per-post values). Every median/ratio/count quoted was computed by script against THIS run’s pulls (pm_pull_1221.py, pm_look_1221.py, pm_tr_1221.py, pm_calc_1221.py, pm_enum_1221.py; harness hermes-verify-inspire-1221pm.py, ALL checks OK). Cross-run deltas: Bedros 12-20 analogy reel 213,239v (12-21 7:06a AM pull) → 476,324v (this run); Kevin 12-19 recap reel 2,148v (AM brief) → 2,191v (this run); Rowan robot reel 187,776v (12-20 PM pull) → 244,526v (this run) — directions confirmed by script.
 window.INSPIRE = {
-  date: '2026-12-21 (AM)',
+  date: '2026-12-21 (PM)',
   drey: {
     reel: {
       url: 'https://www.instagram.com/reel/DhMGykmstiW/',
       who: 'bedroskeuilian',
-      views: 213239,
-      comments: 31,
-      why: 'Bedros’ brand-new reel, posted Sunday 11:40p ET (transcript-verified): 213,239 views, 2,756 likes, 31 comments in ~7h — already 0.42x his other-11 median (512,354) in a fraction of the runtime, i.e. on pace to join his 500k+ run (12-17 confession arc now 520,531v/149c). 177s, one take: “You and I have a lot in common with ChatGPT… it was pretty archaic. It could barely string a couple of sentences together. And most people looked at it as novelty.” Mechanic: a plain PERSONAL analogy for AI progress that flips into a statement about you — no tool demo, no hook-teaching, no news.'
+      views: 476324,
+      comments: 39,
+      why: 'The morning pick, now with mature numbers: Bedros’ 12-20 11:42p personal-analogy reel (transcript-verified this morning: “You and I have a lot in common with ChatGPT… it was pretty archaic”) read 213,239v/31c at 7:06a and sits at 476,324 views, 6,061 likes, 39 comments at ~23h = 1.30x his other-11 median (366,281) — on pace with his 12-17 sibling (519,851v/146c). 177s, one take, plain PERSONAL analogy for AI progress that flips into a statement about you. The skeleton got stronger while the day went dark — that is the whole argument for shipping it tomorrow.'
     },
-    tweak: 'THE TWEAK: your version of Bedros’ analogy skeleton — pick ONE real system you run and explain it with a plain analogy about a person, not a tool: “Your business in January is GPT-2. It can barely string two invoices together. Everyone calls it a novelty. You keep training it anyway — every month it gets less stupid.” One take, 45–60s, one real number on screen [verified result]. Name the operator pain in the first 3 seconds. Zero hashtags, no slogan.',
+    tweak: 'THE TWEAK (same as morning, now urgent): “Your business in January is GPT-2. It can barely string two invoices together. Everyone calls it a novelty. You keep training it anyway — every month it gets less stupid.” One take, 45–60s, phone, one real number on screen [verified result], operator pain in the first 3 seconds. Zero hashtags, no slogan.',
     postIdeas: [
-      'TODAY (Monday, 6th straight day without a feed post — last was 12-15, 218v/0c): the personal-analogy reel above, phone, one take. Dec reels median 118 (n=17) with exactly 1 comment across all 17; statics all-history median 364 (n=6) = 3.08x the reels median. Beat 118 and draw ≥1 comment.',
-      'If filming is out: ship the STATIC — the GPT-2 analogy as line 1 (“Your business in January is GPT-2”), the receipt number under it. Beat 364, draw ≥1 comment.'
+      'TOMORROW (Tuesday) BEFORE NOON: the analogy reel above. Dec reels median 118 (n=17, this run’s snapshot) with exactly 1 comment across all 17; today was the 6th straight day without a feed post (last 12-15, 218v/0c). Beat 118 and draw ≥1 comment.',
+      'If filming is still out: the STATIC — the GPT-2 analogy as line 1, one receipt number under it. All-history statics median 364 (n=6). Beat 364.'
     ]
   },
   kevin: {
     reel: {
-      url: 'https://www.instagram.com/reel/DhLrLvvCjPF/',
-      who: 'davidmeltzer',
-      views: 1976,
-      comments: 5,
-      why: 'Meltzer’s Sunday 2:39p reel (transcript-verified), 24s: “Losing everything over $100 million went bankrupt in 2008… only reason I wanted to be rich was to buy her that house.” 1,976 views, 61 likes, 5 comments = 0.62x his 2026 median (3,167, n=10) at ~16h. The mechanic is what matters: a PAINFUL story told through one person — his mother — with the lesson arriving through her words, not his. (His 12-16 room-standards reel, the skeleton you imitate, matured to 29,661v/22c and holds #1 of his last 10 at 9.37x the median.)'
+      url: 'https://www.instagram.com/reel/DhN7c9ahtkE/',
+      who: 'gerardadams',
+      views: 103782,
+      comments: 49,
+      why: 'Gerard’s brand-new 11:40a ET reel (transcript-verified): 103,782 views, 49 comments at ~6.4h = 1.02x his other-11 median (102,083, n=11) — on his median pace in an afternoon (likes unavailable, provider gap). The mechanic is the point: “You’re no longer chasing your goals alone… That’s the kind of brotherhood we’re building at The Forge. A curated room of established Christian entrepreneurs committed to growing together, holding each other accountable… Ready to find your room? Comment brotherhood for details.” A curated room + comment-word CTA — 1BB’s exact mechanic, in a faith-forward register.'
     },
-    tweak: 'THE TWEAK: your version of Meltzer’s mother-story skeleton — the biggest loss of your year told through ONE person who was in the room: what they said, what it cost, and the one sentence you’d tell the man who hadn’t lost it yet. Calm coach register, faith/family detail, no list, 30–45s. This is the room-standards reel from the last two mornings, now with the story carrier attached — extreme personal stake in the first 3 seconds.',
+    tweak: 'THE TWEAK: your room register on Gerard’s skeleton — one real thing the 10-reach-outs-a-day challenge (today’s caption) changed on your calls [one verified moment], the room framed the way you actually run it (right people, accountability, no pretending), then a comment-word CTA: “Comment room and I’ll send you the details.” Calm coach register, faith/family detail, no list, 30–45s. Your 11-04 room reel (4,812v/53c) is still your strongest comment proof — this is that lane with a proven skeleton.',
     postIdeas: [
-      'TODAY (Monday): the loss-through-one-person reel in Meltzer’s skeleton, 30–45s, one take. Dec reels median 521 (n=12). Beat 521 and draw ≥1 comment. Note: your 12-19 year-recap reel (2,148v/41l/1c) is your #3 Dec reel at 4.12x that median — the personal story lane keeps paying.',
-      'Tonight 5–8p: people-in-frame static. Dec statics median 1,733 (n=17, led by family 4,826v and discipline 3,885v/6c). Beat 1,733. Friday 11:11p reading static reads 532v at ~7h — young, verdict tonight.'
-     ]
-   },
-  note: 'MORNING EDITION 12-21 (Monday). DREY: 6th straight day without a feed post; 11a auto slot dark since 12-15 (it ran daily 12-01→12-15); 1 story this morning. KEVIN: yesterday’s 11:01a 6s reading clip settled at 118v/0c = 0.23x the Dec reels median 521 (n=12) — locked MISS, and it carried a FULL 263-char caption: the empty-caption theory from last week is dead (12-17 empty 111v, 12-20 captioned 118v — two straight 6s clips at ~110-120 while the 12-10 6s identity clip hit 2,904v mid-series; the 6s vessel has cooled, retire it). KEVIN WIN: 12-19 recap reel rose again 2,115v (yesterday evening) → 2,148v/41l — his #3 Dec reel, 4.12x median. SCAN (PUBLIC_PROXY ~7:06a): BEDROS POSTED LAST NIGHT (11:40p ET) — already 213,239v in ~7h. Liam’s “goodbye.” kept climbing: 23,298 (yesterday 7:05a) → 30,075v/114c (+29%) = 2.12x his other-11 median. Meltzer posted twice yesterday (1,823v and 1,976v, both young). Founder stats OFFICIAL_API; 3.08 = 364/118, 4.12 = 2,148/521 by script. All posts pending human approval.'
+      'TOMORROW (Tuesday) 10a–12p: the room reel above. Dec reels median 521 (n=12, same content-non-empty basis as this morning’s logged prediction — the 12-17 no-caption reel is the one exclusion). Beat 521 and draw ≥1 comment.',
+      'ONE ADJUSTMENT — no more bare 9a text statics: your last two (12-20 635v, today 582v/8l/0c = 0.34x the Dec statics median 1,733, n=17) are your two worst Dec statics back-to-back, while the month’s top statics are the 12-16 identity post (4,826v) and discipline post (3,885v/6c) and the 12-19 out-west photo (2,445v). If an evening static runs, put the words on a real photo (people/scene), not a text card — beat 1,733.'
+    ]
+  },
+  note: 'EVENING EDITION 12-21 (Monday, 6:06p ET pull). DREY: 6th straight day without a feed post (1 story, 111v) — the morning analogy assignment unshipped; its proof got stronger (Bedros original matured 213,239 → 476,324v/39c, +123% since the 7a read). KEVIN MISS: today’s 9:01a static 582v/8l/0c at ~9h = 0.34x the Dec statics median 1,733 (n=17) — impressions 582 and reach 326 agree, not a lag signature; verdict locks at 48h but the trajectory is clear. KEVIN MISS LOCKED: the 12-20 reading reel settled 118v/0c = 0.23x the Dec reels median 521 (n=12). Still climbing: 12-19 recap reel 2,148v (AM) → 2,191v/41l/1c = 4.21x, #3 Dec reel. SCAN (PUBLIC_PROXY ~6:05p): Gerard posted 11:40a — room/brotherhood reel on median pace; Bedros posted 3:52p — 14,697v/3,114l/31c at ~2h, too young to judge, verdict next run; Rowan’s robot reel matured 187,776 → 244,526v/104c = 4.04x his other-11 median (60,595, n=11). Founder stats OFFICIAL_API; ratios by script: 0.34 = 582/1733, 0.23 = 118/521, 4.21 = 2191/521, 1.02 = 103782/102083, 1.30 = 476324/366281, 4.04 = 244526/60595. All posts pending human approval.'
 };

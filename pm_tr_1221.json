@@ -1,0 +1,208 @@
+{
+ "rowancheung": {
+  "title": "🚴 This robot learned to mountain bike on 46 kilometers of simulated trails. \n\nThen researchers at the RAI Institute and ETH Zurich took it to a real trail in Switzerland.\n\nAcross six runs, it covered nearly a kilometer, picking its own line through rock beds and tight turns. \n\nIts camera and LiDAR sensors map the ground ahead 30 times a second. Using that map, the robot decides where to steer and shifts its upper body to stay balanced.\n\nThat ability to read terrain on the move could help rescue robots find a way through when a landslide has blocked a familiar route.\n\nSource: @robotics_and_ai_institute",
+  "author": {
+   "username": "rowancheung",
+   "displayName": "rowancheung",
+   "avatar": null
+  },
+  "duration": 66.244,
+  "thumbnail": "https://pub-07615b1b3d2644329e78a06de2625b90.r2.dev/thumbnails/6a337477f81b2c69bce68be4/instagram_DhNwD3MRmpF.jpg",
+  "transcript": {
+   "segments": [
+    {
+     "start": 0,
+     "end": 6.92,
+     "text": "This mountain bike rides itself, but it's actually a two-wheeled robot developed by researchers at the Rye Institute and ETH Zurich."
+    },
+    {
+     "start": 6.92,
+     "end": 11.86,
+     "text": "And impressively, just like a human rider, it shifts its upper body to maintain balance."
+    },
+    {
+     "start": 11.98,
+     "end": 15.82,
+     "text": "But I know what you're thinking. Why are we teaching robots to mountain bike in the first place?"
+    },
+    {
+     "start": 15.92,
+     "end": 20.06,
+     "text": "And that's because mountain biking actually combines two of the biggest challenges in robotics."
+    },
+    {
+     "start": 20.4,
+     "end": 25.38,
+     "text": "And that's because you have to navigate unpredictable terrain while constantly adjusting your movements to avoid falling over."
+    },
+    {
+     "start": 25.38,
+     "end": 30.18,
+     "text": "Traditionally, one system plans a robot's route while another figures out how to physically follow it."
+    },
+    {
+     "start": 30.18,
+     "end": 34.1,
+     "text": "But these researchers trained a single AI model to do both simultaneously,"
+    },
+    {
+     "start": 34.1,
+     "end": 37.78,
+     "text": "using reinforcement learning across 46 kilometers of simulated trails."
+    },
+    {
+     "start": 37.78,
+     "end": 42.82,
+     "text": "In the real world, a camera and LiDAR sensors update a map of the terrain 30 times per second,"
+    },
+    {
+     "start": 42.82,
+     "end": 44.66,
+     "text": "identifying which areas are rideable."
+    },
+    {
+     "start": 44.66,
+     "end": 48.34,
+     "text": "The robot then decides how fast to go, where to steer, and how to balance."
+    },
+    {
+     "start": 48.34,
+     "end": 51.22,
+     "text": "And this is pretty insane, but on a mountain bike trail in Switzerland,"
+    },
+    {
+     "start": 51.22,
+     "end": 53.46,
+     "text": "it reached speeds of nearly 12 miles per hour."
+    },
+    {
+     "start": 53.46,
+     "end": 58.88,
+     "text": "Eventually, this same technology could help search and rescue robots navigate unfamiliar terrain at high speeds,"
+    },
+    {
+     "start": 59,
+     "end": 62.06,
+     "text": "even in areas where natural disasters have reshaped that entire terrain."
+    },
+    {
+     "start": 62.16,
+     "end": 65.56,
+     "text": "If you want to stay in the loop with the latest in AI and robotics, follow for more."
+    }
+   ]
+  },
+  "stats": {
+   "views": null,
+   "likes": 4716,
+   "comments": null,
+   "shares": null,
+   "reposts": null
+  },
+  "publishDate": "2026-12-20T23:06:31.000Z"
+ },
+ "gerardadams": {
+  "title": "Send this to a brother you want to see win.\n\nOnce you have a real brother in your corner, you realize how much you both want to see each other win.\n\nYou’re no longer chasing your goals alone.\n\nYou have men who celebrate your wins, challenge you when you’re falling short, speak truth when you need to hear it, and genuinely want to see you become the man God has called you to be.\n\nThat’s the kind of brotherhood we’re building at The Forge.\n\nA curated room of established Christian entrepreneurs committed to growing together, holding each other accountable, strengthening their faith, and becoming better leaders at home and in business.\n\nBrotherhood was never about competition.\n\nIt was always about helping each other become better men.\n\nReady to find your room?\n\nComment brotherhood for details.",
+  "author": {
+   "username": "gerardadams",
+   "displayName": "gerardadams",
+   "avatar": null
+  },
+  "duration": 11.654,
+  "thumbnail": "https://pub-07615b1b3d2644329e78a06de2625b90.r2.dev/thumbnails/6a337477f81b2c69bce68be4/instagram_DhN7c9ahtkE.jpg",
+  "transcript": {
+   "segments": [
+    {
+     "start": 0,
+     "end": 3.32,
+     "text": "Oh Chanel, who's in Biscayne?"
+    },
+    {
+     "start": 3.32,
+     "end": 7.04,
+     "text": "From the top of God, that's a liability"
+    },
+    {
+     "start": 7.04,
+     "end": 10.24,
+     "text": "Yeah, yeah, who's in my ability?"
+    }
+   ]
+  },
+  "stats": {
+   "views": null,
+   "likes": 3,
+   "comments": null,
+   "shares": null,
+   "reposts": null
+  },
+  "publishDate": "2026-12-21T23:05:19.000Z"
+ },
+ "bedroskeuilian": {
+  "title": "I witnessed a miracle this morning…\n\n…now, if we can just start putting shopping carts away, humanity might be saved. \n\nShoutout to my coaching client and friend @bradzilianjiujitsu for the T-shirt. I got it nice and sweaty!",
+  "author": {
+   "username": "bedroskeuilian",
+   "displayName": "bedroskeuilian",
+   "avatar": null
+  },
+  "duration": 38.636,
+  "thumbnail": "https://pub-07615b1b3d2644329e78a06de2625b90.r2.dev/thumbnails/6a337477f81b2c69bce68be4/instagram_DhOXeCiMfO1.jpg",
+  "transcript": {
+   "segments": [
+    {
+     "start": 0.24,
+     "end": 7.62,
+     "text": "This morning I witnessed what I could only say is a miracle. For a little change of pace, I decided to work out at a different gym, and it's a beautiful gym."
+    },
+    {
+     "start": 8.28,
+     "end": 16.58,
+     "text": "And as I was looking around, everyone who was done with the equipment was racking up their weights and wiping down their sweat."
+    },
+    {
+     "start": 17.06,
+     "end": 22.54,
+     "text": "And all the 45s and the quarters and the dimes were all stacked up so perfectly."
+    },
+    {
+     "start": 22.7,
+     "end": 26.46,
+     "text": "The dumbbells were right where they should be. The benches were all clean."
+    },
+    {
+     "start": 26.46,
+     "end": 29.16,
+     "text": "and I thought that was a pretty cool thing, man."
+    },
+    {
+     "start": 29.56,
+     "end": 31.18,
+     "text": "Shout out to everyone in the world"
+    },
+    {
+     "start": 31.18,
+     "end": 33.56,
+     "text": "who's re-racking their weights and cleaning their benches."
+    },
+    {
+     "start": 33.66,
+     "end": 35.54,
+     "text": "Now, if we could just start putting shopping carts away,"
+    },
+    {
+     "start": 35.92,
+     "end": 38,
+     "text": "we will have accomplished a lot in this world."
+    }
+   ]
+  },
+  "stats": {
+   "views": null,
+   "likes": 3116,
+   "comments": null,
+   "shares": null,
+   "reposts": null
+  },
+  "publishDate": "2026-12-21T23:05:29.000Z"
+ }
+}

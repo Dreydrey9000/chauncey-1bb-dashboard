@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify live inspire.js deploy on Cloudflare Pages (browser UA). Markers: 2026-12-21 PM edition."""
+"""Verify live inspire.js deploy on Cloudflare Pages (browser UA). Markers: 2026-12-22 AM edition."""
 import urllib.request, hashlib, os
 
 url = 'https://1bb-dashboard.pages.dev/inspire.js'
@@ -7,9 +7,9 @@ req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Macintosh
 with urllib.request.urlopen(req, timeout=30) as r:
     body = r.read().decode('utf-8', 'replace')
 print('HTTP', r.status, '| bytes:', len(body))
-print('edition live:', '2026-12-21 (PM)' in body)
+print('edition live:', '2026-12-22 (AM)' in body)
 print('drey reel live (bedros 12-20 11:42p analogy reel):', 'DhMGykmstiW' in body)
-print('kevin reel live (gerard 12-21 11:40a room reel):', 'DhN7c9ahtkE' in body)
+print('kevin reel live (gerard 12-21 brotherhood room reel):', 'DhN7c9ahtkE' in body)
 print('window.INSPIRE shape ok:', body.lstrip().startswith('// Daily inspiration brief'))
 local = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'site', 'inspire.js'), 'rb').read()
 print('sha256 parity:', hashlib.sha256(local).hexdigest() == hashlib.sha256(body.encode()).hexdigest())

@@ -1,38 +1,36 @@
-// Daily inspiration brief — study → imitate → tweak (PM edition, 6:00p ET)
-// Generated 2026-12-27 evening by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API ~6:05p ET pull, saved as pm_look_1227.json — all 5 profiles ok: bedroskeuilian 12, gerardadams 12, liamottley 12, rowancheung 12, davidmeltzer 12). Founder stats = OFFICIAL_API (Zernio REST ~6:05p ET, raw/pm_zern_1227.json, window 12-22→12-27 overlay on posts_all.csv 12-27 6:31a snapshot; every median/ratio/count quoted computed by script against THIS run’s pulls, pm_calc_1227.py + pm_calc2_1227.py + pm_calc3_1227.py). Pre-deploy harness run from /private/tmp. All posts pending human approval.
+// Daily inspiration brief — study → imitate → tweak (AM edition, 7:00a ET)
+// Generated 2026-12-28 morning by Chauncey. Provenance: lookalike stats = PUBLIC_PROXY (TokScript public API ~7:07a ET pull, saved as am_look_1228.json — all 5 profiles ok: bedroskeuilian 12, gerardadams 12, liamottley 12, rowancheung 12, davidmeltzer 12; Liam transcript via get_instagram_transcript title “goodbye.” duration 412.757s — saved as am_tr_1228.json; Bedros transcript 502’d, not needed). Founder stats = OFFICIAL_API (Zernio REST ~7:05a ET, raw/am_zern_1228.json, window 12-23→12-28 overlay on posts_all.csv 12-28 6:31a snapshot; every median/ratio/count quoted computed by script against THIS run’s pulls, am_calc_1228.py). Pre-deploy harness run from /private/tmp. All posts pending human approval.
 window.INSPIRE = {
-  date: '2026-12-27 (PM)',
+  date: '2026-12-28 (AM)',
   drey: {
     reel: {
-      url: 'https://www.instagram.com/reel/DhbqKl7gUZ4/',
-      who: 'bedroskeuilian',
-      views: 7646,
-      comments: 7,
-      why: 'BEDROS’ PEER-REPOST IS THE ZERO-FILMING OBJECT LESSON — 7,646v/7c at 22.5h (+2,726v since this morning), #12 of his 12 by views, yet the HIGHEST comment rate in his whole window: 0.092% vs 0.060% max on his 200k+-view originals. The repost of a peer’s operator-pain clip (Jeff Dudan, “your top performer will leave you”) out-comments every polished original he ships. A repost’s job is comments, not views — at Drey’s scale it feeds the same personal-register proof his own confession series just confirmed twice.'
+      url: 'https://www.instagram.com/reel/DhGMBB1Njhl/',
+      who: 'liamottley',
+      views: 36500,
+      comments: 117,
+      why: 'LIAM’S “GOODBYE.” ORIGIN MONTAGE IS THE LESSON AND THE WARNING — 36,500v/117c/1,309l = 2.55x his 12-reel median 14,308.5, #1 of 12 by views, #3 by comments: a 6.9-minute personal origin story with zero teaching is the biggest thing he has shipped all quarter — and he has been dark 9.8 days since it posted (2026-12-18). The most personal thing he made is the biggest thing he made; the polished teaching engine is not what carries his views or comments.'
     },
-    tweak: 'THE TWEAK — but note you already beat this pattern today: your 11:05a ET question reel (“four kids, three houses, one wife. ONE.”) read 524v/1c/7 likes at 7.1h = 4.33x the Dec reels median 121 (n=19), #2 of 19, and the 12-26 confession matured to 840v/2c (#1 of 19). Your two personal reels in two days are the two best reels of your month. So the repost stays the ZERO-FILMING FALLBACK only: peer clip that names the drowning-operator pain + one overlay line + your question. TOMORROW 11a is series day 3: “what I actually did about it” — the answer to your own confession, one real detail [verified detail], same phone footage, same register, question at the end not a takeaway.'
-    ,
+    tweak: 'THE TWEAK — your own series is already proving his lesson: the 12-27 question reel (“four kids, three houses, one wife. ONE.”) matured overnight 524 → 1,633v/2c/13l at 20.1h = 13.50x your Dec reels median 121 (n=19), #1 of 19, and the 12-26 confession sits at 885v/2c (#2). Two days, two personal reels, the two best reels of your month. TODAY 11a = series day 3 in the Liam format: “what I actually did about it” — the answer to the 12-26 confession told in REAL footage (the actual thing you changed [verified detail]), 60—90s not 6.9 minutes, same phone register, question at the end, no takeaway.',
     postIdeas: [
-      'MONDAY 11a: series day 3 — “what I actually did about it”, one real detail [verified detail]. Beat ≥524v OR ≥2 comments and the confession register is a spine, not a streak.',
-      'Zero-filming fallback (any day): the Bedros repost-take — peer operator-pain clip + one overlay line + your question. Beat >121 AND ≥1 comment.',
-      'January planning: 3 of 19 December reels drew comments and two of those shipped in the last 48 hours — personal first, teaching second, is now a twice-tested rule, not a theory.'
+      'TODAY 11a: series day 3 — “what I actually did about it”, one real detail [verified detail], real footage of the change. Beat ≥1,633v OR ≥2 comments @48h and the confession register is a spine, not a streak.',
+      'Camera off? Zero-filming repost-take: peer operator-pain clip + one overlay line + your question. Bedros’ repost matured to 8,924v/8c at 35.6h = 0.090% comment rate, the highest in his whole window (0.060% max on his 200k+ originals). Beat >121 AND ≥1 comment.',
+      'January note: 3 of 19 December reels drew comments — all personal, two of them in the last 48h; the other 16 drew zero combined. Personal first, teaching second is a twice-compounded rule now.'
     ]
   },
   kevin: {
     reel: {
       url: 'https://www.instagram.com/reel/DhYVIypz5F3/',
       who: 'gerardadams',
-      views: 157048,
+      views: 157225,
       comments: 115,
-      why: 'GERARD’S CHRISTMAS FAMILY DANCE PLATEAUED AT 157,048v/115c = 1.52x his 12-reel median 103,207 (n=12), #2 of 12 by views AND comments (+198v since morning — it has matured; this is near-final). The lane proof for the standing year-in-review ROOMS reel: family+faith+gratitude phone footage out-drew every polished teaching reel in his feed, exactly the register of Kevin’s own 12-26 Christmas people static (3,054v/1c/69 likes = 1.62x his Dec statics median 1,891, n=21, #7 of 21, still accruing).'
+      why: 'GERARD’S FAMILY DANCE HOLDS AT 157,225v/115c = 1.52x his 12-reel median 103,236.5, still #2 of 12 by views AND comments — family+faith+gratitude phone footage out-drew every polished teaching reel in his feed. It is the exact register of your own 12-26 Christmas people static, which reads 3,306v/1c/77l at 40.7h = 1.72x your Dec statics median 1,920 (n=21), #6 of 21, still accruing. Lane proof: your Dec people-in-frame statics (Out west 9,078v/6c, Family 5,325v/1c) out-drew every polished reel all month, and the 11-04 room reel (4,849v/53c) is still your comment king.'
     },
-    tweak: 'THE TWEAK: 4 days left in 2026 — tomorrow is the last comfortable filming window before New Year’s Eve. The year-in-review ROOMS reel: “the theme of my year was great people” (your own 12-26 caption) + 3—4 real 2026 room moments [verified clips] + one line on the room you’re building next year + quiet “comment room and I’ll send the details” CTA, 30—60s, calm-coach register, phone footage fine. This is the destination play: the year-end reflection is the natural door into 1BB.'
-    ,
+    tweak: 'THE TWEAK: this is the last comfortable filming window of 2026 (today + Tue 12-29; 12-30/31 read as NYE-family). The year-in-review ROOMS reel, TODAY 10a—12p: “the theme of my year was great people” (your own 12-26 caption) + 3’4 real 2026 room moments [verified clips] + one line on the room you’re building next year + quiet “comment room and I’ll send the details” CTA. 30—60s, calm-coach register, phone footage fine — Gerard proves polish is not the variable. This is the destination play: the year-end reflection is the natural door into 1BB.',
     postIdeas: [
-      'MONDAY 10a—12p: the year-in-review ROOMS reel above. Beat >495 (Dec reels median, n=16) AND ≥1 comment — only 4 of 16 December reels drew any (16 comments total).',
-      'Verdicts formal at the morning refresh: the 12-26 Tesla teaching reel reads 644v/1c at 30.6h = 1.30x median (mark met); the 12-26 Christmas people static 3,054v = 1.62x statics median (mark met). Both tracking PASS.',
-      'If filming stays off: people-in-frame static (Dec leaders Out west 8,043v/5c, Family 5,271v/1c) — beat >1,891.'
+      'TODAY 10a—12p: the year-in-review ROOMS reel above. Beat >496 (Dec reels median, n=16) AND ≥1 comment — only 4 of 16 December reels drew any (16 comments total).',
+      'Verdicts on the 12-26 pair, both marks cleared with hours to spare: Tesla teaching reel 694v/1c = 1.40x (>431 AND 1 comment), Christmas people static 3,306v/1c/77l = 1.72x (>1,686). Formal 48h marks pass 11:32a and 2:29p ET — the 6p brief records them.',
+      'Camera off? People-in-frame static — December leaders Out west 9,078v/6c, Family 5,325v/1c. Beat >1,920.'
     ]
   },
-  note: 'PM EDITION 12-27, Sunday evening (~6:05p ET TokScript 5/5 profiles, ~6:05p Zernio). DREY: shipped day 2 — the 11:05a ET question reel (four kids, three houses, one wife. ONE.) read 524v/1c/7 likes at 7.1h = 4.33x the Dec median 121 (n=19), #2 of 19; the 12-26 confession matured 751 → 840v/2c, #1 of 19 — the top two December reels shipped in the last two days, both personal. 1 morning story (76v/1c). KEVIN: feed quiet today; both 12-26 posts tracking PASS (Tesla reel 644v/1c = 1.30x; Christmas static 3,054v/1c/69l = 1.62x, #7 of 21), verdicts formal at the morning refresh. SCAN (PUBLIC_PROXY): MELTZER shipped two more today (9a ET 1,505v/2c = 0.38x his median 3,944; 6p ET 99v at 0.2h — too young to judge) — 10 reels in 5 days and 6 of the 10 sit below his median: the volume engine is running but the second spike has not come; one 199k outlier is not a cadence. BEDROS: christmas reel 295,716v/177c still accruing slowly; the repost comment-rate story above is the real lesson. LIAM: goodbye reel 36,404v/117c (#1 of 12 by views) still unfollowed — 9 days dark. ROWAN quiet since 12-21 (309,366v/136c). Founder stats OFFICIAL_API (Zernio ~6:05p overlay on the 12-27 6:31a CSV); every median/ratio/count computed by script this run. All posts pending human approval.'
+  note: 'AM EDITION 12-28, Monday (~7:07a ET TokScript 5/5 profiles, ~7:05a Zernio). DREY: the 12-27 question reel matured overnight 524 → 1,633v/2c/13l at 20.1h = 13.50x the Dec reels median 121 (n=19), #1 of 19; the 12-26 confession 885v/2c (#2) — the two best December reels shipped in the last two days, both personal; 1 story this morning (06:48a, young). Today 11a = confession series day 3. KEVIN: feed quiet since 12-26; both 12-26 posts past their marks and accruing (Tesla reel 694v/1c = 1.40x; Christmas static 3,306v/1c/77l = 1.72x, #6 of 21); today 10a—12p is the last comfortable pre-NYE filming window — the year-in-review ROOMS reel. SCAN (PUBLIC_PROXY): quiet morning — no lookalike shipped since last evening (Gerard dark since 12-25, Bedros since 7:39p, Liam 9.8 days, Rowan since 12-21). Meltzer’ 6p reel from last night — 99v when flagged too-young — matured to 4,595v/1c, just above his 4,411.5 median, but 6 of his 10 reels in 5 days sit below it: volume engine running, second spike not here. Founder stats OFFICIAL_API (Zernio ~7:05a overlay on 12-28 6:31a CSV); every median/ratio/count computed by script this run. All posts pending human approval.'
 };

@@ -1,0 +1,12 @@
+# Append 2026-12-29 AM prediction rows (assert-guarded, one-shot)
+p = '/Users/andrethomas/.hermes/workspaces/chauncey/dashboard/PREDICTIONS.md'
+s = open(p).read()
+anchor = '\n## Graded'
+assert s.count(anchor) == 1, 'anchor count %d' % s.count(anchor)
+
+rows = """| 2026-12-29 AM | Drey | Tuesday 11a ET, series day 4 — last comfortable filming day of 2026 (dark from 12-31 6p): the confession-answer reel, “I’d rather work more than cook, so here’s what I actually did about it” — the system built instead [verified detail], one plain analogy, question at the end, no takeaway. Series proof: the personal trio is #1/#2/#3 of 20 December reels (12-27 question 1,716v/2c; 12-28 cooking 913v/3c/13l FINAL at 20.1h = 7.22x the Dec reels median 126.5, n=20, #2 of 20 — the 12-28 PM mark ≥2 comments AND >121 views MET on both legs; 12-26 confession 910v/2c) and holds 7 of the 8 comments drawn by December reels; the 16 teaching reels Dec 1–15 drew 1 comment combined. Mechanism frame: Bedros’s daily on-camera law engine (10 of his 12 reels at 102k–612k; his 272,283v/53c at 20.7h = #9 of 12, third-lowest rate 0.019% vs 0.060% max) — schedule + face + opinion, no polish. Zero-filming fallback: confession static, one analogy line + one receipt number [verified result] | day 4: ≥2 comments AND >126.5 views @48h / static fallback: >126.5 AND ≥1 comment | medium | — |
+| 2026-12-29 AM | Kevin | Tuesday 10a–12p ET, the LAST 2026 filming window: the year-in-review ROOMS reel (fifth straight brief): “the theme of my year was great people” + 3–4 real 2026 room moments [verified clips] + one line on the room he’s building next year + quiet “comment room and I’ll send the details” CTA, 30–60s, calm-coach register, phone footage fine. Skeleton proof: Gerard’s 12-28 “Forge” 106,042v/60c at 14h = 1.01x his 12-reel median 105,122 with above-median comments (his comment median 82.5) — family-in-frame essay + comment-CTA container, zero polish; his own people statics Out west 10,874v #1 of 22, Family 5,390v #2. Lane proof: statics median 1,766.5 (n=22) = 3.5x reels median 498.0 (n=16); the 12-28 explainer static FINAL 1,163v/1c/11l at 22.2h = 0.66x, #20 of 22 — MISS; the 12-26 pair FORMAL PASS (Tesla reel 746v/1c = 1.50x; Christmas static 3,528v/1c/83l, #6 of 22). If filming off: people-in-frame photo carousel, same caption spine | reel: >498 @48h AND ≥1 comment (4 of 16 Dec reels drew any) / static fallback: >1,766.5 @48h | medium | — |
+"""
+s = s.replace(anchor, '\n' + rows + anchor)
+open(p, 'w').write(s)
+print('appended 2 rows')

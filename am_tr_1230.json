@@ -1,0 +1,83 @@
+{
+ "bedros_origin_1229": {
+  "url": "https://www.instagram.com/reel/Dhi6PnfMDYJ/",
+  "title": "It just takes one big win to break the limiting beliefs forever. \\n\\nBut you might have to work thousands of hours to get to that big win. \\n\\n#fliptheswitch",
+  "duration": 47.506,
+  "segs_head": [
+   "I always grew up with money issues and this disbelief that money's for the rich and money's not for me.",
+   "And money is something that I don't know how to make or manage.",
+   "And all of a sudden I'm making this kind of money.",
+   "I share this with you because that limiter broke, the limiting belief that I had broke.",
+   "And I understood that sales is merely a transference of feelings.",
+   "And I felt so good about fitness and personal training because I was a fat kid.",
+   "Fitness has changed my life.",
+   "It's massively transformed my life.",
+   "that I was just transferring my feelings",
+   "of personal training onto these people.",
+   "So I'm here to tell you that it just takes one big win",
+   "for you to develop the confidence and the competency"
+  ]
+ },
+ "meltzer_9a_1225": {
+  "url": "https://www.instagram.com/reel/DhX8ZH3JdjA/",
+  "title": "I believe we can increase the amount of luck we experience by being intentional about where we direct our attention and effort.\\n\\nWhen you consistently pursue what you want and learn to enjoy the things others are unwilling to do, you create more opportunities for things to align in your favor. What may look like luck to someone else is often the result of what you've been doing every day.",
+  "duration": 25.642,
+  "segs_head": [
+   "There's a mathematical equation to lock. I guarantee it works. Pay attention to what you",
+   "want in the direction that you want to be in. Give it your intention, the empty miler, the consistent,",
+   "persistent pursuit. Learn to love what you don't like and don't love. Learn to love what other",
+   "people don't like and love. Just determine on where you want to be. But the formula comes into",
+   "effect. What you pay attention to, what you give intention to, equals the coinciding of the",
+   "universe, the coincidences, the consequences, the results, the outcomes. And,"
+  ]
+ },
+ "meltzer_6p_1229_new": {
+  "url": "https://www.instagram.com/reel/DhjNWxPhson/",
+  "title": "I've learned that small acts of service can help me shift my energy when I'm struggling. Sometimes, stepping outside, connecting with someone, or doing something kind can help me find a little perspective.\\n\\nYou don't have to feel better before taking a positive step. And you don't have to navigate difficult moments alone.",
+  "duration": 26.325,
+  "segs_head": [
+   "Most people think that they can change the way they feel.",
+   "How many of you have ever said, don't worry, don't worry, to get over the way that you feel?",
+   "It never worked because logics can never change the way you feel.",
+   "Do you know what changes the way you feel?",
+   "You want to change the way you feel?",
+   "Go do something good.",
+   "I always tell people, you're depressed, anxious, frustrated, angry, worried, suicidal even.",
+   "Get off your ass, go outside, pick up trash.",
+   "Go wave to 10 people.",
+   "Go outside and smile at 10 people.",
+   "That action will shift the way you feel."
+  ]
+ },
+ "meltzer_6p_1228": {
+  "url": "https://www.instagram.com/reel/DhgojloR3LX/",
+  "title": "One of the biggest challenges in business is learning to appreciate your progress while pursuing something greater.\\n\\nI've learned that when I become emotionally attached to where I think I should be, I lose sight of how far I've come. Stay committed to the effort, give yourself permission to enjoy the process, and have faith in the things that are compounding beyond your awareness.",
+  "duration": 23.978,
+  "segs_head": [
+   "The problem is we expect progress and the awareness of progress to be apparent almost instantaneously.",
+   "No business is where they want to be and they think they should be where they want to be.",
+   "And that will continue through the entire course of the business.",
+   "So if we can manage the emotional attachment to outcomes and the fear of scarcity capitalization,",
+   "you would get rid of 100% of the common thread between all entrepreneurs and businesses."
+  ]
+ },
+ "rowan_1221": {
+  "url": "https://www.instagram.com/reel/DhNwD3MRmpF/",
+  "title": "\ud83d\udeb4 This robot learned to mountain bike on 46 kilometers of simulated trails. \\n\\nThen researchers at the RAI Institute and ETH Zurich took it to a real trail in Switzerland.\\n\\nAcross six runs, it covered nearly a kilometer, picking its own line through rock beds and tight turns. \\n\\nIts camera and LiDAR sensors map the ground ahead 30 times a second. Using that map, the robot decides where to steer and shifts its upper body to stay balanced.\\n\\nThat ability to read terrain on the move could help rescue robots find a way through when a landslide has blocked a familiar route.\\n\\nSource: @robotics_and_ai_institute",
+  "duration": null,
+  "segs_head": [
+   "This mountain bike rides itself, but it's actually a two-wheeled robot developed by researchers at the Rye Institute and ETH Zurich.",
+   "And impressively, just like a human rider, it shifts its upper body to maintain balance.",
+   "But I know what you're thinking. Why are we teaching robots to mountain bike in the first place?",
+   "And that's because mountain biking actually combines two of the biggest challenges in robotics.",
+   "And that's because you have to navigate unpredictable terrain while constantly adjusting your movements to avoid falling over.",
+   "Traditionally, one system plans a robot's route while another figures out how to physically follow it.",
+   "But these researchers trained a single AI model to do both simultaneously,",
+   "using reinforcement learning across 46 kilometers of simulated trails.",
+   "In the real world, a camera and LiDAR sensors update a map of the terrain 30 times per second,",
+   "identifying which areas are rideable.",
+   "The robot then decides how fast to go, where to steer, and how to balance.",
+   "And this is pretty insane, but on a mountain bike trail in Switzerland,"
+  ]
+ }
+}

@@ -159,7 +159,12 @@ print('MELTZER 6p-ET slot (23:0x UTC): %s' % [(str(p['ts'])[:10], p['views'], p[
 
 liam_latest = max(str(p['ts']) for p in look['liamottley'])
 rowan_latest = max(str(p['ts']) for p in look['rowancheung'] if str(p['ts'])[:4] == '2026' and str(p['ts'])[:7] == '2026-12' or 'DhNwD3MRmpF' in p['url'])
-print('LIAM latest %s (dark %.1fd) | ROWAN latest Dec %s' % (liam_latest, (NOW - datetime.datetime.fromisoformat(liam_latest)).total_seconds() / 86400, rowan_latest))
+def _naive(ts):
+    t = datetime.datetime.fromisoformat(str(ts))
+    if t.tzinfo is not None:
+        t = t.replace(tzinfo=None)
+    return t
+print('LIAM latest %s (dark %.1fd) | ROWAN latest Dec %s' % (str(liam_latest)[:16], (NOW - _naive(liam_latest)).total_seconds() / 86400, str(rowan_latest)[:16]))
 
 # ---------- transcripts on disk ----------
 print()

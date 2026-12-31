@@ -1,4 +1,4 @@
-"""Verify live inspire.js deploy on Cloudflare Pages (browser UA). Markers: 2026-12-30 PM edition."""
+"""Verify live inspire.js deploy on Cloudflare Pages (browser UA). Markers: 2026-12-31 PM edition."""
 import urllib.request, hashlib, os
 
 url = 'https://1bb-dashboard.pages.dev/inspire.js'
@@ -6,7 +6,7 @@ req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Macintosh
 with urllib.request.urlopen(req, timeout=30) as r:
     body = r.read().decode('utf-8', 'replace')
 print('HTTP', r.status, '| bytes:', len(body))
-print('edition live:', '2026-12-30 (PM)' in body)
+print('edition live:', '2026-12-31 (PM)' in body)
 print('drey reel live (bedros origin Dhi6PnfMDYJ):', 'Dhi6PnfMDYJ' in body)
 print('kevin reel live (gerard year-review Dhls5N1Tusn):', 'Dhls5N1Tusn' in body)
 print('window.INSPIRE shape ok:', body.lstrip().startswith('// Daily inspiration brief'))
